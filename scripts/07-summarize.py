@@ -40,7 +40,7 @@ summary = {
         "picked": len(lock["charts"]),
         "fetched": sum("error" not in f for f in fetch),
         "fetchFailed": [f["chart"] for f in fetch if "error" in f],
-        "digestMismatch": [f["chart"] for f in fetch if "error" not in f and not f["digestMatches"]],
+        "checkedAgainstReviewedDigest": [f["chart"] for f in fetch if f.get("expectedFrom") == "reviewed"],
         "rendered": len(ok),
         "neededRequiredValues": [r["chart"] for r in ok if r.get("requiredValues")],
         "renderedAtOtherKubeVersion": {r["chart"]: r["kubeVersion"] for r in ok if r.get("kubeVersion") != "1.38.0"},

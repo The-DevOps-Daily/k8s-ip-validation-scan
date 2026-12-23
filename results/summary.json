@@ -5,7 +5,7 @@
     "fetchFailed": [
       "istio-official/istiod"
     ],
-    "digestMismatch": [
+    "checkedAgainstReviewedDigest": [
       "k8s-dashboard/kubernetes-dashboard"
     ],
     "rendered": 49,
@@ -154,13 +154,13 @@
       "test": "locked-gate-off",
       "featureGates": "StrictIPCIDRValidation=false",
       "exitCode": 1,
-      "message": "E1223 17:37:30.600237  842844 run.go:72] \"command failed\" err=\"cannot set feature gate StrictIPCIDRValidation to false, feature is locked to true\""
+      "message": "E1223 17:55:50.620903  855748 run.go:72] \"command failed\" err=\"cannot set feature gate StrictIPCIDRValidation to false, feature is locked to true\""
     },
     {
       "test": "removed-gate",
       "featureGates": "NodeSwap=true",
       "exitCode": 1,
-      "message": "E1223 17:37:30.926170  842856 run.go:72] \"command failed\" err=\"unrecognized feature gate: NodeSwap\""
+      "message": "E1223 17:55:50.768994  855761 run.go:72] \"command failed\" err=\"unrecognized feature gate: NodeSwap\""
     }
   ],
   "ratchet": [
@@ -272,20 +272,20 @@
   ],
   "stamp": {
     "files": {
-      "charts.lock.json": "468510f2f3135fb51712476569b72c3c76955d8ce90c62b8fa1ed9e200c6e7c1",
+      "charts.lock.json": "9d0c5cb001d83f7a14822aa1cf0a6c7594c552aee00a06c67e0f574e8d7eb276",
       "cmd/ipscan/main.go": "ed1a08568ef3de82d2213131d326f37f86d15a4e5cfa2ac9c4322b48e243752b",
       "cmd/ipscan/main_test.go": "624a97e067b379fbfc070560e16045a31acb1da3370122a9e1719eed012012b8",
       "go.mod": "e44283d9a5b66df7108299b0dbf69bdbe4eb4a66a9343222b389de94e4cb012d",
       "go.sum": "e3c4d23b6911b3b51c3ddbd9aba2f127b8822adeb2fbb8f59b53175fe3a5688b",
       "scripts/00-tools.sh": "02c3caaa399c779b9faf41b41ceb8a3a5a4e8a62fc8aee2990427182b6bd07f6",
-      "scripts/01-pick-charts.py": "7515ed4357719cf6225e6434b665b7989e4537d3b4f1cb93f715311e8511b706",
-      "scripts/02-fetch-charts.py": "24a608fb47480f5cdf07647823d3be37d354e6f706086c6b52e52293b4cd81ff",
+      "scripts/01-pick-charts.py": "95386c1c2a9bf944c055670d23409c5e8016d0e6b449b08a2a9ccb9c6b19f663",
+      "scripts/02-fetch-charts.py": "4e0cc0d4d6b1af8be0275386157af379dec3fca28bc256f66aac432b5e8eed42",
       "scripts/03-render-defaults.py": "abfc7676bf26cfb577e1b9c30dbd242bfde5f9fd258dd126eb80358a4fd19be0",
       "scripts/04-canary.py": "7e2d7591ebe273663a411dad7fa11228ee94a701be678f2cfd3e985982d128c5",
       "scripts/05-apiserver-check.py": "a93f3fe467023f4099f060d10815b1ee35b05cbc6f9cd1c19b2115b155432b0b",
       "scripts/05-apiserver.sh": "6440e99d445c661cf426c13f6f200bc10ec255edf0bad7399c3c67c63836d247",
       "scripts/06-ratchet.py": "db07b5ba63321c62ecfbbc01c76eafeb93a67f3a369559270cbe4b664f83caee",
-      "scripts/07-summarize.py": "bc4842efde262453658e47519b72f941ba92ac829eb4964f6485d1e2ad9e65cf",
+      "scripts/07-summarize.py": "ba60fce39cc6031a3ae4c9007ee7fd09a1bcc06489bdf44b40724cde94af7a09",
       "testdata/known-bad.yaml": "068ec8d44b809212aa137ac9c97876e7b972f0be5d721a1ee390a468952b7a8e",
       "testdata/ratchet.yaml": "92e3d5c6b089a7cfbf26f2fc1f4c02a0c446ca0ac2fa77833d5e791dfc3bdf45",
       "values/render-overrides.json": "d67bc0ccbb963301c5e000753b1bf9b964ff090887f3b36f48b17655b2afb662",

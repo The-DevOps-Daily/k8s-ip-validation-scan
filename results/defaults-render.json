@@ -326,7 +326,7 @@
   {
     "chart": "istio-official/istiod",
     "version": "1.30.9",
-    "error": "fetch: Command '['.work/bin/helm', 'pull', 'istiod', '--repo', 'https://istio-release.storage.googleapis.com/charts', '--version', '1.30.9', '-d', '.work/tmp/pull']' returned non-zero exit status 1."
+    "error": "fetch: Command '['.work/bin/helm', 'pull', 'istiod', '--repo', 'https://istio-release.storage.googleapis.com/charts', '--version', '1.30.9', '-d', '.work/tmp/tmpl16voqfi/pull']' returned non-zero exit status 1."
   },
   {
     "chart": "rancher-stable/rancher",

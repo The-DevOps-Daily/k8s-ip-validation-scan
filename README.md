@@ -39,7 +39,7 @@ stage's files, so you can rerun from the middle.
 ```bash
 scripts/00-tools.sh            # helm v4.3.3, kube-apiserver v1.38.0, etcd v3.7.3 into .work/, sha256-checked
 scripts/01-pick-charts.py 50   # top 50 Helm charts on Artifact Hub by stars -> charts.lock.json (already committed)
-scripts/02-fetch-charts.py     # download the pinned .tgz files, check digests -> results/fetch.json
+scripts/02-fetch-charts.py     # download the pinned .tgz files over https, keep only exact sha256 matches -> results/fetch.json
 scripts/03-render-defaults.py  # helm template with default values, scan -> results/defaults-*
 scripts/04-canary.py           # inject rejected values through each chart's own knobs -> results/canary-*
 scripts/05-apiserver.sh        # real kube-apiserver v1.38.0: gates, dry-run of every render, stored objects
@@ -85,8 +85,10 @@ charts on 23 Dec 2026:
 - Stars are a popularity proxy; Artifact Hub does not publish install counts.
 - `istio-official/istiod` could not be fetched (HTTP 403 from both the Helm
   repository and the OCI registry on 23 Dec 2026).
-- The kubernetes-dashboard tarball GitHub served did not match the digest
-  Artifact Hub lists; we scanned the served file.
+- The kubernetes-dashboard tarball does not match the digest Artifact Hub
+  lists. It does match the sha256 GitHub reports for the release asset
+  (uploaded with the release, never replaced), so `charts.lock.json` pins that
+  reviewed digest with a note.
 - Knob discovery only finds the four key names; free-form escape hatches such as
   `extraPodSpec` or raw manifests are not exercised.
 - Custom resources are scanned by field name only; whether an operator copies the

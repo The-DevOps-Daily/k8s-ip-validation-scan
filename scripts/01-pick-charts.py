@@ -33,6 +33,12 @@ def stable(v):
     return "-" not in v.lstrip("v").split("+")[0]
 
 
+# Keep digests we reviewed by hand (see 02-fetch-charts.py) when re-picking.
+try:
+    old = {(c["repo"], c["name"], c["version"]): c for c in json.load(open("charts.lock.json"))["charts"]}
+except FileNotFoundError:
+    old = {}
+
 search = get(f"{API}/packages/search?kind=0&sort=stars&limit={N}&offset=0")["packages"]
 charts = []
 for rank, p in enumerate(search[:N], 1):
@@ -53,6 +59,9 @@ for rank, p in enumerate(search[:N], 1):
         "sha256": pinned.get("digest"),
         "hasValuesSchema": pinned.get("has_values_schema", False),
     })
+    prev = old.get((repo, name, version), {})
+    if prev.get("reviewedSha256"):
+        charts[-1].update(reviewedSha256=prev["reviewedSha256"], reviewNote=prev.get("reviewNote", ""))
     print(f"{rank:2} {repo}/{name} {version}", file=sys.stderr)
     time.sleep(0.3)
 

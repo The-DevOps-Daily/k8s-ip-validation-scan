@@ -108,7 +108,9 @@
       "repoUrl": "https://kubernetes.github.io/dashboard",
       "contentUrl": "https://github.com/kubernetes/dashboard/releases/download/kubernetes-dashboard-7.14.0/kubernetes-dashboard-7.14.0.tgz",
       "sha256": "7836110210ed6ade548d7598b0c71992c1e6b13a04cc560d7bdd2d1558a49920",
-      "hasValuesSchema": false
+      "hasValuesSchema": false,
+      "reviewedSha256": "37be462a39258fda57a2a5e5d81082d8d28a8083c7977f4f4632fa374b1a616d",
+      "reviewNote": "Artifact Hub lists 7836110210ed6ade548d7598b0c71992c1e6b13a04cc560d7bdd2d1558a49920, but the contentUrl is the GitHub release asset, and GitHub reports this sha256 for it (uploaded 2025-10-30T14:00:18Z with the release, never updated). Checked on 2026-12-23."
     },
     {
       "rank": 10,
