@@ -1,0 +1,81 @@
+{
+ "arbiter": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.1.1",
+    "hostnames": [
+     "canary-1.internal"
+    ]
+   }
+  ]
+ },
+ "externalAccess": {
+  "hidden": {
+   "service": {
+    "loadBalancerSourceRanges": [
+     "10.2.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  },
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.3.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "hidden": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.4.1",
+    "hostnames": [
+     "canary-4.internal"
+    ]
+   }
+  ]
+ },
+ "hostAliases": [
+  {
+   "ip": "::ffff:10.0.5.1",
+   "hostnames": [
+    "canary-5.internal"
+   ]
+  }
+ ],
+ "mcp": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.6.1",
+    "hostnames": [
+     "canary-6.internal"
+    ]
+   }
+  ],
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.7.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "passwordUpdateJob": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.8.1",
+    "hostnames": [
+     "canary-8.internal"
+    ]
+   }
+  ]
+ },
+ "service": {
+  "externalIPs": [
+   "192.168.9.010"
+  ],
+  "loadBalancerSourceRanges": [
+   "10.10.0.1/16"
+  ],
+  "type": "LoadBalancer"
+ }
+}

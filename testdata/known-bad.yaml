@@ -1,0 +1,84 @@
+# Every value here comes from the KEP-4858 examples or the upstream unit tests.
+# `ipscan scan` must report each line marked BAD as rejected-strict.
+apiVersion: apps/v1
+kind: DaemonSet
+metadata: {name: node-agent, namespace: kube-system}
+spec:
+  selector: {matchLabels: {app: node-agent}}
+  template:
+    metadata: {labels: {app: node-agent}}
+    spec:
+      dnsPolicy: None
+      dnsConfig:
+        nameservers:
+          - 10.96.0.10        # ok
+          - 05.06.07.08       # BAD: leading zeros
+      hostAliases:
+        - ip: "::ffff:1.2.3.4"  # BAD: IPv4-mapped IPv6
+          hostnames: [legacy.internal]
+        - ip: 2001:db8:0:0::2   # ok, warning only: non-canonical IPv6
+          hostnames: [v6.internal]
+      containers: [{name: agent, image: busybox:1.37}]
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: edge
+spec:
+  type: LoadBalancer
+  loadBalancerSourceRanges:
+    - " 192.168.0.0/16 "  # ok: whitespace is trimmed
+    - 192.12.2.8/24       # BAD: bits set beyond the prefix length
+  externalIPs:
+    - 172.030.099.099     # BAD: leading zeros
+  ports: [{port: 80}]
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: edge-annotation
+  annotations:
+    service.beta.kubernetes.io/load-balancer-source-ranges: "10.0.0.0/8, 010.1.0.0/16"  # second is BAD
+spec:
+  type: LoadBalancer
+  ports: [{port: 80}]
+---
+apiVersion: v1
+kind: Service
+metadata: {name: db-headless}
+spec:
+  clusterIP: None   # skipped: "None" means headless, not an IP
+  ports: [{port: 5432}]
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata: {name: egress}
+spec:
+  podSelector: {}
+  egress:
+    - to:
+        - ipBlock:
+            cidr: 0.0.0.0/0           # ok
+            except: [169.254.169.254/16]  # BAD: bits beyond prefix
+---
+apiVersion: v1
+kind: Endpoints
+metadata: {name: external-db}
+subsets:
+  - addresses: [{ip: "::ffff:10.0.0.5"}]   # BAD
+    ports: [{port: 5432}]
+---
+apiVersion: monitoring.coreos.com/v1
+kind: Prometheus
+metadata: {name: k8s}
+spec:
+  hostAliases:
+    - ip: 010.0.0.1      # BAD, but in a custom resource: the operator copies it into a StatefulSet
+      hostnames: [thanos.internal]
+---
+apiVersion: v1
+kind: Service
+metadata: {name: junk}
+spec:
+  externalIPs: ["{{ .Values.ip }}"]   # never valid, with or without the strict rules
+  ports: [{port: 80}]

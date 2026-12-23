@@ -1,0 +1,14 @@
+certmanager-issuer:
+  email: ops@example.com
+global:
+  psql:
+    host: postgres.example.com
+    password: {secret: gitlab-postgres, key: password}
+  redis:
+    host: redis.example.com
+  appConfig:
+    object_store:
+      enabled: true
+      connection: {secret: gitlab-object-storage, key: connection}
+registry:
+  storage: {secret: gitlab-registry-storage, key: config}

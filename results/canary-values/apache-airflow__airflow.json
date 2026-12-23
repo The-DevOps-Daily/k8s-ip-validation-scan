@@ -1,0 +1,126 @@
+{
+ "apiServer": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.1.1",
+    "hostnames": [
+     "canary-1.internal"
+    ]
+   }
+  ],
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.2.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "flower": {
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.3.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "scheduler": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.4.1",
+    "hostnames": [
+     "canary-4.internal"
+    ]
+   }
+  ]
+ },
+ "triggerer": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.5.1",
+    "hostnames": [
+     "canary-5.internal"
+    ]
+   }
+  ]
+ },
+ "webserver": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.6.1",
+    "hostnames": [
+     "canary-6.internal"
+    ]
+   }
+  ],
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.7.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "workers": {
+  "celery": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.8.1",
+     "hostnames": [
+      "canary-8.internal"
+     ]
+    }
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.9.1",
+    "hostnames": [
+     "canary-9.internal"
+    ]
+   }
+  ],
+  "kubernetes": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.10.1",
+     "hostnames": [
+      "canary-10.internal"
+     ]
+    }
+   ]
+  }
+ },
+ "postgresql": {
+  "primary": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.11.1",
+     "hostnames": [
+      "canary-11.internal"
+     ]
+    }
+   ],
+   "service": {
+    "loadBalancerSourceRanges": [
+     "10.12.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  },
+  "readReplicas": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.13.1",
+     "hostnames": [
+      "canary-13.internal"
+     ]
+    }
+   ],
+   "service": {
+    "loadBalancerSourceRanges": [
+     "10.14.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  }
+ }
+}

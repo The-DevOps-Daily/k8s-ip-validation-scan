@@ -1,0 +1,6 @@
+{
+  "rancher-stable/rancher": {
+    "kubeVersion": "1.37.0",
+    "reason": "rancher 2.16.0 declares kubeVersion < 1.38.0-0, so helm refuses to render it for 1.38"
+  }
+}

@@ -1,0 +1,23 @@
+{
+ "hostAliases": [
+  {
+   "ip": "::ffff:10.0.1.1",
+   "hostnames": [
+    "canary-1.internal"
+   ]
+  }
+ ],
+ "redis-ha": {
+  "haproxy": {
+   "service": {
+    "externalIPs": [
+     "192.168.2.010"
+    ],
+    "loadBalancerSourceRanges": [
+     "10.3.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  }
+ }
+}

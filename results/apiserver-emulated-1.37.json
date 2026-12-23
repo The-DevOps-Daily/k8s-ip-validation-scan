@@ -1,0 +1,11 @@
+{
+  "testdata": {
+    "objects": 7,
+    "accepted": 6,
+    "rejectedIP": 1,
+    "rejectedOther": 0,
+    "ipFieldsRejected": 1,
+    "agree": 2,
+    "disagree": 5
+  }
+}

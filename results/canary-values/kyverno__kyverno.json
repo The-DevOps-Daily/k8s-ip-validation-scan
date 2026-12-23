@@ -1,0 +1,30 @@
+{
+ "admissionController": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.1.010"
+   ]
+  }
+ },
+ "backgroundController": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.2.010"
+   ]
+  }
+ },
+ "cleanupController": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.3.010"
+   ]
+  }
+ },
+ "reportsController": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.4.010"
+   ]
+  }
+ }
+}

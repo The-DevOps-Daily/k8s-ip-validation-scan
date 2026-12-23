@@ -1,0 +1,30 @@
+{
+ "controller": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.1.010"
+   ]
+  },
+  "loadBalancerSourceRanges": [
+   "10.2.0.1/16"
+  ]
+ },
+ "server": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.3.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.4.1",
+    "hostnames": [
+     "canary-4.internal"
+    ]
+   }
+  ],
+  "loadBalancerSourceRanges": [
+   "10.5.0.1/16"
+  ]
+ }
+}

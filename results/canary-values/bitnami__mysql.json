@@ -1,0 +1,50 @@
+{
+ "passwordUpdateJob": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.1.1",
+    "hostnames": [
+     "canary-1.internal"
+    ]
+   }
+  ]
+ },
+ "primary": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.2.1",
+    "hostnames": [
+     "canary-2.internal"
+    ]
+   }
+  ],
+  "service": {
+   "externalIPs": [
+    "192.168.3.010"
+   ],
+   "loadBalancerSourceRanges": [
+    "10.4.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "secondary": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.5.1",
+    "hostnames": [
+     "canary-5.internal"
+    ]
+   }
+  ],
+  "service": {
+   "externalIPs": [
+    "192.168.6.010"
+   ],
+   "loadBalancerSourceRanges": [
+    "10.7.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "broker": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.1.1",
+    "hostnames": [
+     "canary-1.internal"
+    ]
+   }
+  ]
+ },
+ "controller": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.2.1",
+    "hostnames": [
+     "canary-2.internal"
+    ]
+   }
+  ]
+ },
+ "dnsConfig": {
+  "nameservers": [
+   "010.096.3.010"
+  ]
+ },
+ "externalAccess": {
+  "broker": {
+   "service": {
+    "externalIPs": [
+     "192.168.4.010"
+    ],
+    "loadBalancerSourceRanges": [
+     "10.5.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  },
+  "controller": {
+   "service": {
+    "externalIPs": [
+     "192.168.6.010"
+    ],
+    "loadBalancerSourceRanges": [
+     "10.7.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  }
+ },
+ "service": {
+  "loadBalancerSourceRanges": [
+   "10.8.0.1/16"
+  ],
+  "type": "LoadBalancer"
+ }
+}

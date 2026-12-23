@@ -1,0 +1,179 @@
+{
+ "global": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.1.010"
+   ]
+  }
+ },
+ "shared-secrets": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.2.010"
+   ]
+  }
+ },
+ "upgradeCheck": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.3.010"
+   ]
+  }
+ },
+ "certmanager": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.4.1",
+    "hostnames": [
+     "canary-4.internal"
+    ]
+   }
+  ]
+ },
+ "certmanager-issuer": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.5.010"
+   ]
+  }
+ },
+ "gitlab-runner": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.6.1",
+    "hostnames": [
+     "canary-6.internal"
+    ]
+   }
+  ]
+ },
+ "haproxy": {
+  "controller": {
+   "dnsConfig": {
+    "nameservers": [
+     "010.096.7.010"
+    ]
+   },
+   "service": {
+    "externalIPs": [
+     "192.168.8.010"
+    ],
+    "loadBalancerSourceRanges": [
+     "10.9.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  }
+ },
+ "nginx-ingress-geo": {
+  "controller": {
+   "admissionWebhooks": {
+    "service": {
+     "externalIPs": [
+      "192.168.10.010"
+     ],
+     "loadBalancerSourceRanges": [
+      "10.11.0.1/16"
+     ],
+     "type": "LoadBalancer"
+    }
+   },
+   "dnsConfig": {
+    "nameservers": [
+     "010.096.12.010"
+    ]
+   },
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.13.1",
+     "hostnames": [
+      "canary-13.internal"
+     ]
+    }
+   ],
+   "metrics": {
+    "service": {
+     "externalIPs": [
+      "192.168.14.010"
+     ],
+     "loadBalancerSourceRanges": [
+      "10.15.0.1/16"
+     ],
+     "type": "LoadBalancer"
+    }
+   },
+   "service": {
+    "externalIPs": [
+     "192.168.16.010"
+    ],
+    "internal": {
+     "externalIPs": [
+      "192.168.17.010"
+     ],
+     "loadBalancerSourceRanges": [
+      "10.18.0.1/16"
+     ]
+    },
+    "loadBalancerSourceRanges": [
+     "10.19.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  },
+  "defaultBackend": {
+   "service": {
+    "externalIPs": [
+     "192.168.20.010"
+    ],
+    "loadBalancerSourceRanges": [
+     "10.21.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  }
+ },
+ "prometheus": {
+  "server": {
+   "dnsConfig": {
+    "nameservers": [
+     "010.096.22.010"
+    ]
+   },
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.23.1",
+     "hostnames": [
+      "canary-23.internal"
+     ]
+    }
+   ],
+   "service": {
+    "externalIPs": [
+     "192.168.24.010"
+    ],
+    "loadBalancerSourceRanges": [
+     "10.25.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  }
+ },
+ "registry": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.26.010"
+   ]
+  }
+ },
+ "traefik": {
+  "service": {
+   "externalIPs": [
+    "192.168.27.010"
+   ],
+   "loadBalancerSourceRanges": [
+    "10.28.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ }
+}

@@ -1,0 +1,450 @@
+[
+  {
+    "chart": "prometheus-community/kube-prometheus-stack",
+    "version": "96.9.4",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 127,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "cert-manager/cert-manager",
+    "version": "1.22.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 44,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "argo/argo-cd",
+    "version": "10.20.13",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 58,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "ingress-nginx/ingress-nginx",
+    "version": "4.15.1",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 18,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "prometheus-community/prometheus",
+    "version": "31.3.1",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 23,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "bitnami/redis",
+    "version": "28.3.20",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 14,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "traefik/traefik",
+    "version": "43.3.1",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 8,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "bitnami/postgresql",
+    "version": "18.12.34",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 7,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "k8s-dashboard/kubernetes-dashboard",
+    "version": "7.14.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 23,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "grafana/loki",
+    "version": "7.7.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": true,
+    "objects": 30,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "metrics-server/metrics-server",
+    "version": "3.14.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 9,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "hashicorp/vault",
+    "version": "0.35.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 13,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "gitlab/gitlab",
+    "version": "10.7.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": true,
+    "objects": 150,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "harbor/harbor",
+    "version": "1.20.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 31,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "bitnami/keycloak",
+    "version": "25.2.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 15,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "jenkinsci/jenkins",
+    "version": "5.15.23",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 14,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "external-secrets-operator/external-secrets",
+    "version": "3.0.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 45,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "external-dns/external-dns",
+    "version": "1.24.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": true,
+    "objects": 5,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "longhorn/longhorn",
+    "version": "1.13.1",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 64,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "bitnami/rabbitmq",
+    "version": "16.0.14",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 10,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "aws/aws-load-balancer-controller",
+    "version": "3.8.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": true,
+    "objects": 11,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "gitlab/gitlab-runner",
+    "version": "0.96.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 2,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "bitnami/kafka",
+    "version": "32.4.3",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 11,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "cilium/cilium",
+    "version": "1.20.6",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 25,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "bitnami/external-dns",
+    "version": "9.0.3",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 7,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "apache-airflow/airflow",
+    "version": "1.22.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 39,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "bitnami/mysql",
+    "version": "14.0.3",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 8,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "elastic/elasticsearch",
+    "version": "8.5.1",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 7,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "bitnami/mongodb",
+    "version": "20.0.26",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 8,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "vmware-tanzu/velero",
+    "version": "12.2.6",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 14,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "nextcloud/nextcloud",
+    "version": "9.4.7",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 3,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "cluster-autoscaler/cluster-autoscaler",
+    "version": "9.61.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 7,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "bitnami/minio",
+    "version": "17.0.21",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 11,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "metallb/metallb",
+    "version": "0.16.2",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 42,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "kyverno/kyverno",
+    "version": "3.10.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 84,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "cloudnative-pg/cloudnative-pg",
+    "version": "0.30.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 22,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "istio-official/istiod",
+    "version": "1.30.9",
+    "error": "fetch: Command '['.work/bin/helm', 'pull', 'istiod', '--repo', 'https://istio-release.storage.googleapis.com/charts', '--version', '1.30.9', '-d', '.work/tmp/pull']' returned non-zero exit status 1."
+  },
+  {
+    "chart": "rancher-stable/rancher",
+    "version": "2.16.0",
+    "kubeVersion": "1.37.0",
+    "requiredValues": true,
+    "objects": 19,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "argo/argo-workflows",
+    "version": "2.0.23",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 25,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "gitea/gitea",
+    "version": "12.7.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 30,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "sonarqube/sonarqube",
+    "version": "2026.6.1001",
+    "kubeVersion": "1.38.0",
+    "requiredValues": true,
+    "objects": 8,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "fluent/fluent-bit",
+    "version": "0.59.1",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 7,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "datadog/datadog",
+    "version": "3.293.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 38,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "oauth2-proxy/oauth2-proxy",
+    "version": "10.7.4",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 5,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "runix/pgadmin4",
+    "version": "1.72.0",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 6,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "bitnami/nginx",
+    "version": "25.2.22",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 6,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "bitnami/wordpress",
+    "version": "34.2.16",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 15,
+    "valuesChecked": 1,
+    "verdicts": {
+      "ok": 1
+    }
+  },
+  {
+    "chart": "bitnami/thanos",
+    "version": "17.3.1",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 11,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "goauthentik/authentik",
+    "version": "2026.11.1",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 9,
+    "valuesChecked": 0,
+    "verdicts": {}
+  },
+  {
+    "chart": "bitnami-labs/sealed-secrets",
+    "version": "2.18.6",
+    "kubeVersion": "1.38.0",
+    "requiredValues": false,
+    "objects": 10,
+    "valuesChecked": 0,
+    "verdicts": {}
+  }
+]

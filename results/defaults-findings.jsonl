@@ -1,0 +1,1 @@
+{"label":"bitnami/wordpress","kind":"Deployment","name":"scan/scan-wordpress","path":"spec.template.spec.hostAliases[0].ip","field":"pod.hostAliases.ip","scope":"core","value":"127.0.0.1","verdict":"ok"}

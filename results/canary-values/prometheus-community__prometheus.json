@@ -1,0 +1,89 @@
+{
+ "server": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.1.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.2.1",
+    "hostnames": [
+     "canary-2.internal"
+    ]
+   }
+  ],
+  "service": {
+   "externalIPs": [
+    "192.168.3.010"
+   ],
+   "loadBalancerSourceRanges": [
+    "10.4.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "alertmanager": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.5.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.6.1",
+    "hostnames": [
+     "canary-6.internal"
+    ]
+   }
+  ],
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.7.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  },
+  "servicePerReplica": {
+   "loadBalancerSourceRanges": [
+    "10.8.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "kube-state-metrics": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.9.010"
+   ]
+  },
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.10.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "prometheus-node-exporter": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.11.010"
+   ]
+  }
+ },
+ "prometheus-pushgateway": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.12.1",
+    "hostnames": [
+     "canary-12.internal"
+    ]
+   }
+  ],
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.13.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ }
+}

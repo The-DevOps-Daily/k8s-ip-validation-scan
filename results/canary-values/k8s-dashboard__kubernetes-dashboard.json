@@ -1,0 +1,94 @@
+{
+ "cert-manager": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.1.1",
+    "hostnames": [
+     "canary-1.internal"
+    ]
+   }
+  ]
+ },
+ "nginx": {
+  "controller": {
+   "admissionWebhooks": {
+    "service": {
+     "externalIPs": [
+      "192.168.2.010"
+     ],
+     "loadBalancerSourceRanges": [
+      "10.3.0.1/16"
+     ],
+     "type": "LoadBalancer"
+    }
+   },
+   "dnsConfig": {
+    "nameservers": [
+     "010.096.4.010"
+    ]
+   },
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.5.1",
+     "hostnames": [
+      "canary-5.internal"
+     ]
+    }
+   ],
+   "metrics": {
+    "service": {
+     "externalIPs": [
+      "192.168.6.010"
+     ],
+     "loadBalancerSourceRanges": [
+      "10.7.0.1/16"
+     ],
+     "type": "LoadBalancer"
+    }
+   },
+   "service": {
+    "externalIPs": [
+     "192.168.8.010"
+    ],
+    "internal": {
+     "externalIPs": [
+      "192.168.9.010"
+     ],
+     "loadBalancerSourceRanges": [
+      "10.10.0.1/16"
+     ]
+    },
+    "loadBalancerSourceRanges": [
+     "10.11.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  },
+  "defaultBackend": {
+   "service": {
+    "externalIPs": [
+     "192.168.12.010"
+    ],
+    "loadBalancerSourceRanges": [
+     "10.13.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  }
+ },
+ "kong": {
+  "proxy": {
+   "loadBalancerSourceRanges": [
+    "10.14.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "metrics-server": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.15.010"
+   ]
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "hostAliases": [
+  {
+   "ip": "::ffff:10.0.1.1",
+   "hostnames": [
+    "canary-1.internal"
+   ]
+  }
+ ],
+ "keda": {
+  "global": {
+   "dnsConfig": {
+    "nameservers": [
+     "010.096.2.010"
+    ]
+   }
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.3.1",
+    "hostnames": [
+     "canary-3.internal"
+    ]
+   }
+  ],
+  "metricsServer": {
+   "dnsConfig": {
+    "nameservers": [
+     "010.096.4.010"
+    ]
+   }
+  },
+  "operator": {
+   "dnsConfig": {
+    "nameservers": [
+     "010.096.5.010"
+    ]
+   }
+  },
+  "webhooks": {
+   "dnsConfig": {
+    "nameservers": [
+     "010.096.6.010"
+    ]
+   }
+  }
+ }
+}

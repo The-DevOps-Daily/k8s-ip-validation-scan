@@ -1,0 +1,29 @@
+{
+  "defaults": {
+    "objects": 345,
+    "accepted": 345,
+    "rejectedIP": 0,
+    "rejectedOther": 0,
+    "ipFieldsRejected": 0,
+    "agree": 345,
+    "disagree": 0
+  },
+  "canary": {
+    "objects": 294,
+    "accepted": 159,
+    "rejectedIP": 135,
+    "rejectedOther": 0,
+    "ipFieldsRejected": 186,
+    "agree": 294,
+    "disagree": 0
+  },
+  "testdata": {
+    "objects": 7,
+    "accepted": 1,
+    "rejectedIP": 6,
+    "rejectedOther": 0,
+    "ipFieldsRejected": 8,
+    "agree": 7,
+    "disagree": 0
+  }
+}

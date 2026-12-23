@@ -1,0 +1,450 @@
+[
+  {
+    "chart": "prometheus-community/kube-prometheus-stack",
+    "version": "96.9.4",
+    "file": ".work/charts/prometheus-community__kube-prometheus-stack-96.9.4.tgz",
+    "via": "cached",
+    "size": 1016689,
+    "sha256": "720eb76111998920ce0218228eef3073bc01e365a92d5adc4f78aac31477e86a",
+    "digestMatches": true
+  },
+  {
+    "chart": "cert-manager/cert-manager",
+    "version": "1.22.0",
+    "file": ".work/charts/cert-manager__cert-manager-1.22.0.tgz",
+    "via": "cached",
+    "size": 178257,
+    "sha256": "32282a777ad6a5719960dc9792877520bfa209dd5344e27f642860f28bd19301",
+    "digestMatches": true
+  },
+  {
+    "chart": "argo/argo-cd",
+    "version": "10.20.13",
+    "file": ".work/charts/argo__argo-cd-10.20.13.tgz",
+    "via": "cached",
+    "size": 253188,
+    "sha256": "189bfb67c3868610b188177e3d0d3849ffcf0241c390aef504a2609f4f3e9c9c",
+    "digestMatches": true
+  },
+  {
+    "chart": "ingress-nginx/ingress-nginx",
+    "version": "4.15.1",
+    "file": ".work/charts/ingress-nginx__ingress-nginx-4.15.1.tgz",
+    "via": "cached",
+    "size": 63237,
+    "sha256": "3eff0bd18151d6e6b1c441463410571443dda1ac78292cb189346628de784f0c",
+    "digestMatches": true
+  },
+  {
+    "chart": "prometheus-community/prometheus",
+    "version": "31.3.1",
+    "file": ".work/charts/prometheus-community__prometheus-31.3.1.tgz",
+    "via": "cached",
+    "size": 99887,
+    "sha256": "4de944ff7a9db1590fbc7558e0fd453d479b660e3f7a2ce7badff63aea19d8ec",
+    "digestMatches": true
+  },
+  {
+    "chart": "bitnami/redis",
+    "version": "28.3.20",
+    "file": ".work/charts/bitnami__redis-28.3.20.tgz",
+    "via": "cached",
+    "size": 106261,
+    "sha256": "bd5acc13c3c72db892c762983063409b3c3816567c95a2015f960b425ccb302b",
+    "digestMatches": true
+  },
+  {
+    "chart": "traefik/traefik",
+    "version": "43.3.1",
+    "file": ".work/charts/traefik__traefik-43.3.1.tgz",
+    "via": "cached",
+    "size": 298428,
+    "sha256": "dab046af32b64911ab9be7f5406aefef7547f6a47b226362967c56577a9d4142",
+    "digestMatches": true
+  },
+  {
+    "chart": "bitnami/postgresql",
+    "version": "18.12.34",
+    "file": ".work/charts/bitnami__postgresql-18.12.34.tgz",
+    "via": "cached",
+    "size": 91247,
+    "sha256": "3b679881a648641234cabda0db4bb2736a0b62125c366b0a7b55563e41929679",
+    "digestMatches": true
+  },
+  {
+    "chart": "k8s-dashboard/kubernetes-dashboard",
+    "version": "7.14.0",
+    "file": ".work/charts/k8s-dashboard__kubernetes-dashboard-7.14.0.tgz",
+    "via": "cached",
+    "size": 394960,
+    "sha256": "37be462a39258fda57a2a5e5d81082d8d28a8083c7977f4f4632fa374b1a616d",
+    "digestMatches": false
+  },
+  {
+    "chart": "grafana/loki",
+    "version": "7.7.0",
+    "file": ".work/charts/grafana__loki-7.7.0.tgz",
+    "via": "cached",
+    "size": 170017,
+    "sha256": "174c803546f65879a5b4dac60d2780621fd69bc790c1e66de936046e43ccbc43",
+    "digestMatches": true
+  },
+  {
+    "chart": "metrics-server/metrics-server",
+    "version": "3.14.0",
+    "file": ".work/charts/metrics-server__metrics-server-3.14.0.tgz",
+    "via": "cached",
+    "size": 14677,
+    "sha256": "c2ca1185c01e6e7f53dd1b7d131f0c9b3fa50e003ed068b784563a1b5a3422a1",
+    "digestMatches": true
+  },
+  {
+    "chart": "hashicorp/vault",
+    "version": "0.35.0",
+    "file": ".work/charts/hashicorp__vault-0.35.0.tgz",
+    "via": "cached",
+    "size": 58010,
+    "sha256": "af113ee85a97e425dabd2c6a92f04cd46716a370c0dc4e66034d456647ada1de",
+    "digestMatches": true
+  },
+  {
+    "chart": "gitlab/gitlab",
+    "version": "10.7.0",
+    "file": ".work/charts/gitlab__gitlab-10.7.0.tgz",
+    "via": "cached",
+    "size": 1405299,
+    "sha256": "51858088a9172ec574fc13fcae5accad25ce19addadf832db1c2a567d9b8a275",
+    "digestMatches": true
+  },
+  {
+    "chart": "harbor/harbor",
+    "version": "1.20.0",
+    "file": ".work/charts/harbor__harbor-1.20.0.tgz",
+    "via": "cached",
+    "size": 61411,
+    "sha256": "6b7caf06c86ea94ef00aa6519769b48f634ecc3375ac68db4af724638bd03ae2",
+    "digestMatches": true
+  },
+  {
+    "chart": "bitnami/keycloak",
+    "version": "25.2.0",
+    "file": ".work/charts/bitnami__keycloak-25.2.0.tgz",
+    "via": "cached",
+    "size": 152121,
+    "sha256": "572b6173dcad490f7b7d2f463eaa186e512d0afbd3a24629d150156a9438d89c",
+    "digestMatches": true
+  },
+  {
+    "chart": "jenkinsci/jenkins",
+    "version": "5.15.23",
+    "file": ".work/charts/jenkinsci__jenkins-5.15.23.tgz",
+    "via": "cached",
+    "size": 101440,
+    "sha256": "6f17bb0eb086ffa1be5eddbdd31e42f3d08be683346e6c87c6a4d1ae5274fdb8",
+    "digestMatches": true
+  },
+  {
+    "chart": "external-secrets-operator/external-secrets",
+    "version": "3.0.0",
+    "file": ".work/charts/external-secrets-operator__external-secrets-3.0.0.tgz",
+    "via": "cached",
+    "size": 184119,
+    "sha256": "94fd12937d82a2c26b809b1bf4b1d1425f89ee10d9e9ff420d45891f3cbed56a",
+    "digestMatches": true
+  },
+  {
+    "chart": "external-dns/external-dns",
+    "version": "1.24.0",
+    "file": ".work/charts/external-dns__external-dns-1.24.0.tgz",
+    "via": "cached",
+    "size": 28809,
+    "sha256": "ebd3e13e32fca4aabf9d07090cca8c4bf4f73bcc89e5254e5650388bdac2e34a",
+    "digestMatches": true
+  },
+  {
+    "chart": "longhorn/longhorn",
+    "version": "1.13.1",
+    "file": ".work/charts/longhorn__longhorn-1.13.1.tgz",
+    "via": "cached",
+    "size": 90858,
+    "sha256": "8f1fce6959cb6fd900213d56a2b9ae39764302bfc26f08df6e81d12c7f834f4d",
+    "digestMatches": true
+  },
+  {
+    "chart": "bitnami/rabbitmq",
+    "version": "16.0.14",
+    "file": ".work/charts/bitnami__rabbitmq-16.0.14.tgz",
+    "via": "cached",
+    "size": 73978,
+    "sha256": "df625220cafdfe892e68c1b3f1a5500049acd227fe90b2deca04df13190a176b",
+    "digestMatches": true
+  },
+  {
+    "chart": "aws/aws-load-balancer-controller",
+    "version": "3.8.0",
+    "file": ".work/charts/aws__aws-load-balancer-controller-3.8.0.tgz",
+    "via": "cached",
+    "size": 45413,
+    "sha256": "a221ea52eecf64f9a9006b608c029fc8c263c2a289af035d267a9c57a116aa79",
+    "digestMatches": true
+  },
+  {
+    "chart": "gitlab/gitlab-runner",
+    "version": "0.96.0",
+    "file": ".work/charts/gitlab__gitlab-runner-0.96.0.tgz",
+    "via": "cached",
+    "size": 36549,
+    "sha256": "e5f3aab398fcc1d8bd4b76b289e18c428b6a7f6a9fbe2d5bfa1c138b02633d0e",
+    "digestMatches": true
+  },
+  {
+    "chart": "bitnami/kafka",
+    "version": "32.4.3",
+    "file": ".work/charts/bitnami__kafka-32.4.3.tgz",
+    "via": "cached",
+    "size": 107599,
+    "sha256": "fe39cc71f350929c35561b30c1c7f3e16019de69edab9b82d656d0aca7667a64",
+    "digestMatches": true
+  },
+  {
+    "chart": "cilium/cilium",
+    "version": "1.20.6",
+    "file": ".work/charts/cilium__cilium-1.20.6.tgz",
+    "via": "cached",
+    "size": 222140,
+    "sha256": "f7039072dc5b78e038aa6327deb37f6e74f9a0a659b9a2113e9616aab750d46a",
+    "digestMatches": true
+  },
+  {
+    "chart": "bitnami/external-dns",
+    "version": "9.0.3",
+    "file": ".work/charts/bitnami__external-dns-9.0.3.tgz",
+    "via": "cached",
+    "size": 66051,
+    "sha256": "4f701e842ab91a2a07c1b9ee6c18619b3ec38a61e9327e4b7bfebbcb544ac3d7",
+    "digestMatches": true
+  },
+  {
+    "chart": "apache-airflow/airflow",
+    "version": "1.22.0",
+    "file": ".work/charts/apache-airflow__airflow-1.22.0.tgz",
+    "via": "cached",
+    "size": 291304,
+    "sha256": "1f7d1dfe3d58e2c54899950aba907a43625a18c8b6fb3c54760c21592129a5b6",
+    "digestMatches": true
+  },
+  {
+    "chart": "bitnami/mysql",
+    "version": "14.0.3",
+    "file": ".work/charts/bitnami__mysql-14.0.3.tgz",
+    "via": "cached",
+    "size": 69215,
+    "sha256": "fc7c297ce7e2953190e313d4afc4f3093a9f8d47e82d15e6c933982c0d0b8ac2",
+    "digestMatches": true
+  },
+  {
+    "chart": "elastic/elasticsearch",
+    "version": "8.5.1",
+    "file": ".work/charts/elastic__elasticsearch-8.5.1.tgz",
+    "via": "cached",
+    "size": 28898,
+    "sha256": "8a5e70ec72dc480c8a01b079bf7240722da7d017f5683178e23a745d418448ba",
+    "digestMatches": true
+  },
+  {
+    "chart": "bitnami/mongodb",
+    "version": "20.0.26",
+    "file": ".work/charts/bitnami__mongodb-20.0.26.tgz",
+    "via": "cached",
+    "size": 130849,
+    "sha256": "3bd4f9bc26c5f8f28332f980e4d6a8e9f3522ab625d17c11c407fa105d1eb91e",
+    "digestMatches": true
+  },
+  {
+    "chart": "vmware-tanzu/velero",
+    "version": "12.2.6",
+    "file": ".work/charts/vmware-tanzu__velero-12.2.6.tgz",
+    "via": "cached",
+    "size": 42775,
+    "sha256": "c76ed250a97f50df5ea6247d75e46f3da8c1de5c5b6897b6c4a478ab13462e1b",
+    "digestMatches": true
+  },
+  {
+    "chart": "nextcloud/nextcloud",
+    "version": "9.4.7",
+    "file": ".work/charts/nextcloud__nextcloud-9.4.7.tgz",
+    "via": "cached",
+    "size": 363685,
+    "sha256": "b95ff8595a0d90509ab9fe3512961a145bddda18985d24536919f4ca6961dc61",
+    "digestMatches": true
+  },
+  {
+    "chart": "cluster-autoscaler/cluster-autoscaler",
+    "version": "9.61.0",
+    "file": ".work/charts/cluster-autoscaler__cluster-autoscaler-9.61.0.tgz",
+    "via": "cached",
+    "size": 33580,
+    "sha256": "53a7e45c346626b9d0ff026f3aca9835b67f5abf95afbb9ef1318027ed528779",
+    "digestMatches": true
+  },
+  {
+    "chart": "bitnami/minio",
+    "version": "17.0.21",
+    "file": ".work/charts/bitnami__minio-17.0.21.tgz",
+    "via": "cached",
+    "size": 73939,
+    "sha256": "0a82daf088c8971cc5c727abbc68798d64283fef702ccd58f7bd499ceeda6a09",
+    "digestMatches": true
+  },
+  {
+    "chart": "metallb/metallb",
+    "version": "0.16.2",
+    "file": ".work/charts/metallb__metallb-0.16.2.tgz",
+    "via": "cached",
+    "size": 50866,
+    "sha256": "96667a810bdf9b9d1e6d320af16a4e66c63ba56301bc21005e645cd7a1c298a4",
+    "digestMatches": true
+  },
+  {
+    "chart": "kyverno/kyverno",
+    "version": "3.10.0",
+    "file": ".work/charts/kyverno__kyverno-3.10.0.tgz",
+    "via": "cached",
+    "size": 817897,
+    "sha256": "55961392dc0821eb367323f0e9585c061dd4407ef7ada921bd56ea1642c2a301",
+    "digestMatches": true
+  },
+  {
+    "chart": "cloudnative-pg/cloudnative-pg",
+    "version": "0.30.0",
+    "file": ".work/charts/cloudnative-pg__cloudnative-pg-0.30.0.tgz",
+    "via": "cached",
+    "size": 229345,
+    "sha256": "993da831f6ef8dd38b8d22da88a4c21fc4d5a520c02a1ceee4cde4f593e77c3c",
+    "digestMatches": true
+  },
+  {
+    "chart": "istio-official/istiod",
+    "version": "1.30.9",
+    "file": ".work/charts/istio-official__istiod-1.30.9.tgz",
+    "via": "helm pull",
+    "error": "Command '['.work/bin/helm', 'pull', 'istiod', '--repo', 'https://istio-release.storage.googleapis.com/charts', '--version', '1.30.9', '-d', '.work/tmp/pull']' returned non-zero exit status 1."
+  },
+  {
+    "chart": "rancher-stable/rancher",
+    "version": "2.16.0",
+    "file": ".work/charts/rancher-stable__rancher-2.16.0.tgz",
+    "via": "cached",
+    "size": 23154,
+    "sha256": "d4d2f0cb4e6bdf1a797dfa416a375830594fa31eea04283a764a9a9ce3c849b7",
+    "digestMatches": true
+  },
+  {
+    "chart": "argo/argo-workflows",
+    "version": "2.0.23",
+    "file": ".work/charts/argo__argo-workflows-2.0.23.tgz",
+    "via": "cached",
+    "size": 92432,
+    "sha256": "1298c830d7dcaddbbb0637c8206a92eff7d0378700e09914872f012ef59cb64a",
+    "digestMatches": true
+  },
+  {
+    "chart": "gitea/gitea",
+    "version": "12.7.0",
+    "file": ".work/charts/gitea__gitea-12.7.0.tgz",
+    "via": "cached",
+    "size": 467076,
+    "sha256": "5881ef9c59400bee2d5547e77c4cd0efb925143c2f5d93fb4f38446db76b0167",
+    "digestMatches": true
+  },
+  {
+    "chart": "sonarqube/sonarqube",
+    "version": "2026.6.1001",
+    "file": ".work/charts/sonarqube__sonarqube-2026.6.1001.tgz",
+    "via": "cached",
+    "size": 280910,
+    "sha256": "c3d34a214bec819f1ce0a6b05450af416a3787ccbf563a3b1b3e6e698bc6537d",
+    "digestMatches": true
+  },
+  {
+    "chart": "fluent/fluent-bit",
+    "version": "0.59.1",
+    "file": ".work/charts/fluent__fluent-bit-0.59.1.tgz",
+    "via": "cached",
+    "size": 19847,
+    "sha256": "70939ed6e8cb81c89aeb97e951a482f16f69b945cac8dbcf14acff2e43b05963",
+    "digestMatches": true
+  },
+  {
+    "chart": "datadog/datadog",
+    "version": "3.293.0",
+    "file": ".work/charts/datadog__datadog-3.293.0.tgz",
+    "via": "cached",
+    "size": 604137,
+    "sha256": "cef4afedeb87452a91c02c1f80e104182766930538a7c8276ca26d1a36d62987",
+    "digestMatches": true
+  },
+  {
+    "chart": "oauth2-proxy/oauth2-proxy",
+    "version": "10.7.4",
+    "file": ".work/charts/oauth2-proxy__oauth2-proxy-10.7.4.tgz",
+    "via": "cached",
+    "size": 70620,
+    "sha256": "e860a4d4e758a584120d62c00363f15c5067f09167d19846be6034b696e1f19c",
+    "digestMatches": true
+  },
+  {
+    "chart": "runix/pgadmin4",
+    "version": "1.72.0",
+    "file": ".work/charts/runix__pgadmin4-1.72.0.tgz",
+    "via": "cached",
+    "size": 31939,
+    "sha256": "48d3c50269daa7aab8c3c6ea80334a3ad1e99eb7110079d0e2b410582242023e",
+    "digestMatches": true
+  },
+  {
+    "chart": "bitnami/nginx",
+    "version": "25.2.22",
+    "file": ".work/charts/bitnami__nginx-25.2.22.tgz",
+    "via": "cached",
+    "size": 62211,
+    "sha256": "c6acecda0ab5ce754b456fc813891eb26494d357c43c472704417a20130a48fd",
+    "digestMatches": true
+  },
+  {
+    "chart": "bitnami/wordpress",
+    "version": "34.2.16",
+    "file": ".work/charts/bitnami__wordpress-34.2.16.tgz",
+    "via": "cached",
+    "size": 197057,
+    "sha256": "deb83afe2a3738fac15f1332b9c0be179d011a30ebdf75f28ec8e13e0db088f6",
+    "digestMatches": true
+  },
+  {
+    "chart": "bitnami/thanos",
+    "version": "17.3.1",
+    "file": ".work/charts/bitnami__thanos-17.3.1.tgz",
+    "via": "cached",
+    "size": 223509,
+    "sha256": "805d2c3464ca1cf8311c2b0a7e391439acf05691ff05388afe968c74ac93e226",
+    "digestMatches": true
+  },
+  {
+    "chart": "goauthentik/authentik",
+    "version": "2026.11.1",
+    "file": ".work/charts/goauthentik__authentik-2026.11.1.tgz",
+    "via": "cached",
+    "size": 122272,
+    "sha256": "20ca868afe7b892af269c32e811da7591773b11ef5b93306fa0ffa16757d1a22",
+    "digestMatches": true
+  },
+  {
+    "chart": "bitnami-labs/sealed-secrets",
+    "version": "2.18.6",
+    "file": ".work/charts/bitnami-labs__sealed-secrets-2.18.6.tgz",
+    "via": "cached",
+    "size": 21932,
+    "sha256": "4af8cb2b150b83460f15242e36706159cb77f6ba834f79a7bd172cb2f5debc72",
+    "digestMatches": true
+  }
+]

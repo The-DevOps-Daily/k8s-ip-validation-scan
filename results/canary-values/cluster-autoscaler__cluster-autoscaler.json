@@ -1,0 +1,16 @@
+{
+ "dnsConfig": {
+  "nameservers": [
+   "010.096.1.010"
+  ]
+ },
+ "service": {
+  "externalIPs": [
+   "192.168.2.010"
+  ],
+  "loadBalancerSourceRanges": [
+   "10.3.0.1/16"
+  ],
+  "type": "LoadBalancer"
+ }
+}

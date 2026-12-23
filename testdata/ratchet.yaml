@@ -1,0 +1,43 @@
+# Seeded through an API server that still accepts these values (1.38 emulating
+# 1.37 with StrictIPCIDRValidation=false), then checked against plain 1.38.
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: web, namespace: ratchet}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: web}}
+  template:
+    metadata: {labels: {app: web}}
+    spec:
+      dnsConfig:
+        nameservers: ["010.096.000.010"]
+      containers: [{name: web, image: nginx:1.29}]
+---
+apiVersion: v1
+kind: Service
+metadata: {name: edge, namespace: ratchet}
+spec:
+  selector: {app: web}
+  externalIPs: ["192.168.001.010"]
+  ports: [{port: 80}]
+---
+apiVersion: apps/v1
+kind: DaemonSet
+metadata: {name: node-agent, namespace: ratchet}
+spec:
+  selector: {matchLabels: {app: node-agent}}
+  template:
+    metadata: {labels: {app: node-agent}}
+    spec:
+      hostAliases:
+        - ip: "::ffff:10.0.0.5"
+          hostnames: [metrics.internal]
+      containers: [{name: agent, image: busybox:1.37}]
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: standalone, namespace: ratchet, labels: {app: standalone}}
+spec:
+  dnsConfig:
+    nameservers: ["010.096.000.010"]
+  containers: [{name: app, image: busybox:1.37}]

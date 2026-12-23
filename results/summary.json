@@ -1,0 +1,302 @@
+{
+  "charts": {
+    "picked": 50,
+    "fetched": 49,
+    "fetchFailed": [
+      "istio-official/istiod"
+    ],
+    "digestMismatch": [
+      "k8s-dashboard/kubernetes-dashboard"
+    ],
+    "rendered": 49,
+    "neededRequiredValues": [
+      "grafana/loki",
+      "gitlab/gitlab",
+      "external-dns/external-dns",
+      "aws/aws-load-balancer-controller",
+      "rancher-stable/rancher",
+      "sonarqube/sonarqube"
+    ],
+    "renderedAtOtherKubeVersion": {
+      "rancher-stable/rancher": "1.37.0"
+    }
+  },
+  "defaults": {
+    "objects": 1198,
+    "ipValuesChecked": 1,
+    "verdicts": {
+      "ok": 1
+    }
+  },
+  "canary": {
+    "knobs": 391,
+    "chartsWithKnobs": 42,
+    "chartsWithoutKnobs": [
+      "harbor/harbor",
+      "longhorn/longhorn",
+      "aws/aws-load-balancer-controller",
+      "metallb/metallb",
+      "cloudnative-pg/cloudnative-pg",
+      "rancher-stable/rancher",
+      "bitnami-labs/sealed-secrets"
+    ],
+    "chartsWhereACanaryReachedACoreField": 41,
+    "chartsWhereACanaryReachedCoreOrCustomResource": 41,
+    "outcomes": {
+      "reaches-custom-resource": 4,
+      "reaches-core-field": 171,
+      "not-rendered": 216
+    },
+    "byKnob": {
+      "dnsConfig": {
+        "reaches-custom-resource": 2,
+        "not-rendered": 46,
+        "reaches-core-field": 59
+      },
+      "externalIPs": {
+        "reaches-core-field": 18,
+        "not-rendered": 26
+      },
+      "hostAliases": {
+        "reaches-custom-resource": 2,
+        "not-rendered": 71,
+        "reaches-core-field": 52
+      },
+      "loadBalancerSourceRanges": {
+        "reaches-core-field": 42,
+        "not-rendered": 73
+      }
+    },
+    "chartsWithValuesSchema": 17,
+    "chartsWithValuesSchemaAndKnobs": 14,
+    "knobsBlockedBySchema": 0,
+    "knobsRewrittenToCanonical": 0,
+    "customResourceKinds": {
+      "Alertmanager": 2,
+      "Prometheus": 2
+    }
+  },
+  "apiserver": {
+    "defaults": {
+      "objects": 345,
+      "accepted": 345,
+      "rejectedIP": 0,
+      "rejectedOther": 0,
+      "ipFieldsRejected": 0,
+      "agree": 345,
+      "disagree": 0
+    },
+    "canary": {
+      "objects": 294,
+      "accepted": 159,
+      "rejectedIP": 135,
+      "rejectedOther": 0,
+      "ipFieldsRejected": 186,
+      "agree": 294,
+      "disagree": 0
+    },
+    "testdata": {
+      "objects": 7,
+      "accepted": 1,
+      "rejectedIP": 6,
+      "rejectedOther": 0,
+      "ipFieldsRejected": 8,
+      "agree": 7,
+      "disagree": 0
+    }
+  },
+  "emulated137": [
+    {
+      "kind": "DaemonSet",
+      "name": "node-agent",
+      "status": 201,
+      "warnings": 3
+    },
+    {
+      "kind": "Service",
+      "name": "edge",
+      "status": 201,
+      "warnings": 3
+    },
+    {
+      "kind": "Service",
+      "name": "edge-annotation",
+      "status": 201,
+      "warnings": 0
+    },
+    {
+      "kind": "Service",
+      "name": "db-headless",
+      "status": 201,
+      "warnings": 0
+    },
+    {
+      "kind": "NetworkPolicy",
+      "name": "egress",
+      "status": 201,
+      "warnings": 1
+    },
+    {
+      "kind": "Endpoints",
+      "name": "external-db",
+      "status": 201,
+      "warnings": 2
+    },
+    {
+      "kind": "Service",
+      "name": "junk",
+      "status": 422,
+      "warnings": 0
+    }
+  ],
+  "gates": [
+    {
+      "test": "locked-gate-off",
+      "featureGates": "StrictIPCIDRValidation=false",
+      "exitCode": 1,
+      "message": "E1223 17:37:30.600237  842844 run.go:72] \"command failed\" err=\"cannot set feature gate StrictIPCIDRValidation to false, feature is locked to true\""
+    },
+    {
+      "test": "removed-gate",
+      "featureGates": "NodeSwap=true",
+      "exitCode": 1,
+      "message": "E1223 17:37:30.926170  842856 run.go:72] \"command failed\" err=\"unrecognized feature gate: NodeSwap\""
+    }
+  ],
+  "ratchet": [
+    {
+      "step": "seed Deployment on 1.38 emulating 1.37 with the gate off",
+      "status": 201,
+      "expectedFromBlog": "accepted"
+    },
+    {
+      "step": "seed Service on 1.38 emulating 1.37 with the gate off",
+      "status": 201,
+      "expectedFromBlog": "accepted"
+    },
+    {
+      "step": "seed DaemonSet on 1.38 emulating 1.37 with the gate off",
+      "status": 201,
+      "expectedFromBlog": "accepted"
+    },
+    {
+      "step": "seed Pod on 1.38 emulating 1.37 with the gate off",
+      "status": 201,
+      "expectedFromBlog": "accepted"
+    },
+    {
+      "step": "read the stored Deployment on plain 1.38",
+      "status": 200,
+      "expectedFromBlog": "200"
+    },
+    {
+      "step": "label the Deployment (unrelated change)",
+      "status": 422,
+      "expectedFromBlog": "accepted"
+    },
+    {
+      "step": "rollout restart: change a template annotation, keep the nameserver",
+      "status": 422,
+      "expectedFromBlog": "accepted"
+    },
+    {
+      "step": "scale the Deployment through /scale (what kubectl scale and the HPA do)",
+      "status": 422,
+      "expectedFromBlog": "accepted"
+    },
+    {
+      "step": "write Deployment status (what the Deployment controller does)",
+      "status": 200,
+      "expectedFromBlog": "accepted"
+    },
+    {
+      "step": "change the bad nameserver to another bad one",
+      "status": 422,
+      "expectedFromBlog": "rejected"
+    },
+    {
+      "step": "new ReplicaSet from the stored template (what a rollout creates)",
+      "status": 422,
+      "expectedFromBlog": "rejected"
+    },
+    {
+      "step": "new Pod from the stored template (what a ReplicaSet or DaemonSet creates)",
+      "status": 422,
+      "expectedFromBlog": "rejected"
+    },
+    {
+      "step": "label the DaemonSet (unrelated change)",
+      "status": 422,
+      "expectedFromBlog": "accepted"
+    },
+    {
+      "step": "label the Pod (unrelated change)",
+      "status": 422,
+      "expectedFromBlog": "accepted"
+    },
+    {
+      "step": "write Pod status (what the scheduler and kubelet do)",
+      "status": 200,
+      "expectedFromBlog": "accepted"
+    },
+    {
+      "step": "label the Service (unrelated change)",
+      "status": 200,
+      "expectedFromBlog": "accepted"
+    },
+    {
+      "step": "add a valid external IP next to the stored bad one",
+      "status": 200,
+      "expectedFromBlog": "accepted"
+    },
+    {
+      "step": "recreate the Service from its stored spec under a new name",
+      "status": 422,
+      "expectedFromBlog": "rejected"
+    },
+    {
+      "step": "fix the nameserver to canonical form",
+      "status": 200,
+      "expectedFromBlog": "accepted"
+    },
+    {
+      "step": "fix the DaemonSet host alias to canonical form",
+      "status": 200,
+      "expectedFromBlog": "accepted"
+    },
+    {
+      "step": "delete the Pod (the only way to fix an immutable Pod field)",
+      "status": 200,
+      "expectedFromBlog": "accepted"
+    }
+  ],
+  "stamp": {
+    "files": {
+      "charts.lock.json": "468510f2f3135fb51712476569b72c3c76955d8ce90c62b8fa1ed9e200c6e7c1",
+      "cmd/ipscan/main.go": "ed1a08568ef3de82d2213131d326f37f86d15a4e5cfa2ac9c4322b48e243752b",
+      "cmd/ipscan/main_test.go": "624a97e067b379fbfc070560e16045a31acb1da3370122a9e1719eed012012b8",
+      "go.mod": "e44283d9a5b66df7108299b0dbf69bdbe4eb4a66a9343222b389de94e4cb012d",
+      "go.sum": "e3c4d23b6911b3b51c3ddbd9aba2f127b8822adeb2fbb8f59b53175fe3a5688b",
+      "scripts/00-tools.sh": "02c3caaa399c779b9faf41b41ceb8a3a5a4e8a62fc8aee2990427182b6bd07f6",
+      "scripts/01-pick-charts.py": "7515ed4357719cf6225e6434b665b7989e4537d3b4f1cb93f715311e8511b706",
+      "scripts/02-fetch-charts.py": "24a608fb47480f5cdf07647823d3be37d354e6f706086c6b52e52293b4cd81ff",
+      "scripts/03-render-defaults.py": "abfc7676bf26cfb577e1b9c30dbd242bfde5f9fd258dd126eb80358a4fd19be0",
+      "scripts/04-canary.py": "7e2d7591ebe273663a411dad7fa11228ee94a701be678f2cfd3e985982d128c5",
+      "scripts/05-apiserver-check.py": "a93f3fe467023f4099f060d10815b1ee35b05cbc6f9cd1c19b2115b155432b0b",
+      "scripts/05-apiserver.sh": "6440e99d445c661cf426c13f6f200bc10ec255edf0bad7399c3c67c63836d247",
+      "scripts/06-ratchet.py": "db07b5ba63321c62ecfbbc01c76eafeb93a67f3a369559270cbe4b664f83caee",
+      "scripts/07-summarize.py": "bc4842efde262453658e47519b72f941ba92ac829eb4964f6485d1e2ad9e65cf",
+      "testdata/known-bad.yaml": "068ec8d44b809212aa137ac9c97876e7b972f0be5d721a1ee390a468952b7a8e",
+      "testdata/ratchet.yaml": "92e3d5c6b089a7cfbf26f2fc1f4c02a0c446ca0ac2fa77833d5e791dfc3bdf45",
+      "values/render-overrides.json": "d67bc0ccbb963301c5e000753b1bf9b964ff090887f3b36f48b17655b2afb662",
+      "values/required/aws__aws-load-balancer-controller.yaml": "854a1571be6a4bd284f5d7fa6cb0e0b276ee3a50e0cbb53308bd24a1a502a697",
+      "values/required/external-dns__external-dns.yaml": "276b8ec7c3d7c3e44f659e8044ada4af9d3a48c4d9afc439012c534b839f5032",
+      "values/required/gitlab__gitlab.yaml": "56981784d189b5206f8d6e110fe59700ce05976e16897f0704d0a71c41b07780",
+      "values/required/grafana__loki.yaml": "687052a34d29f0feaf3d31b3f04f16196f20d1e7443ac8f171d9881b7b334366",
+      "values/required/rancher-stable__rancher.yaml": "235f97d386bbc96586a2a021210b7e1cfecddc614c04c8e9d5fe891f4bbb8fbb",
+      "values/required/sonarqube__sonarqube.yaml": "cbf74fabf2392e56219772942dd41ed95ddf1bee0f29785bc72da71dcf86b4ac"
+    },
+    "helm": "v4.3.3+gcd79a89",
+    "kubeApiserver": "Kubernetes v1.38.0"
+  }
+}

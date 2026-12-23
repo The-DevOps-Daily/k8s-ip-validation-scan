@@ -1,0 +1,79 @@
+{
+ "global": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.1.1",
+    "hostnames": [
+     "canary-1.internal"
+    ]
+   }
+  ]
+ },
+ "server": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.2.010"
+   ]
+  },
+  "service": {
+   "externalIPs": [
+    "192.168.3.010"
+   ],
+   "loadBalancerSourceRanges": [
+    "10.4.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "worker": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.5.010"
+   ]
+  }
+ },
+ "postgresql": {
+  "passwordUpdateJob": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.6.1",
+     "hostnames": [
+      "canary-6.internal"
+     ]
+    }
+   ]
+  },
+  "primary": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.7.1",
+     "hostnames": [
+      "canary-7.internal"
+     ]
+    }
+   ],
+   "service": {
+    "loadBalancerSourceRanges": [
+     "10.8.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  },
+  "readReplicas": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.9.1",
+     "hostnames": [
+      "canary-9.internal"
+     ]
+    }
+   ],
+   "service": {
+    "loadBalancerSourceRanges": [
+     "10.10.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  }
+ }
+}

@@ -1,0 +1,334 @@
+{
+ "adminApi": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.1.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.2.1",
+    "hostnames": [
+     "canary-2.internal"
+    ]
+   }
+  ]
+ },
+ "backend": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.3.010"
+   ]
+  }
+ },
+ "bloomBuilder": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.4.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.5.1",
+    "hostnames": [
+     "canary-5.internal"
+    ]
+   }
+  ]
+ },
+ "bloomGateway": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.6.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.7.1",
+    "hostnames": [
+     "canary-7.internal"
+    ]
+   }
+  ]
+ },
+ "bloomPlanner": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.8.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.9.1",
+    "hostnames": [
+     "canary-9.internal"
+    ]
+   }
+  ]
+ },
+ "chunksCache": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.10.010"
+   ]
+  },
+  "l2": {
+   "dnsConfig": {
+    "nameservers": [
+     "010.096.11.010"
+    ]
+   }
+  }
+ },
+ "compactor": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.12.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.13.1",
+    "hostnames": [
+     "canary-13.internal"
+    ]
+   }
+  ]
+ },
+ "distributor": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.14.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.15.1",
+    "hostnames": [
+     "canary-15.internal"
+    ]
+   }
+  ]
+ },
+ "enterpriseGateway": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.16.1",
+    "hostnames": [
+     "canary-16.internal"
+    ]
+   }
+  ]
+ },
+ "gateway": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.17.010"
+   ]
+  }
+ },
+ "indexGateway": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.18.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.19.1",
+    "hostnames": [
+     "canary-19.internal"
+    ]
+   }
+  ]
+ },
+ "ingester": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.20.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.21.1",
+    "hostnames": [
+     "canary-21.internal"
+    ]
+   }
+  ]
+ },
+ "loki": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.22.010"
+   ]
+  }
+ },
+ "lokiCanary": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.23.010"
+   ]
+  }
+ },
+ "overridesExporter": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.24.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.25.1",
+    "hostnames": [
+     "canary-25.internal"
+    ]
+   }
+  ]
+ },
+ "patternIngester": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.26.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.27.1",
+    "hostnames": [
+     "canary-27.internal"
+    ]
+   }
+  ]
+ },
+ "querier": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.28.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.29.1",
+    "hostnames": [
+     "canary-29.internal"
+    ]
+   }
+  ]
+ },
+ "queryFrontend": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.30.1",
+    "hostnames": [
+     "canary-30.internal"
+    ]
+   }
+  ]
+ },
+ "queryScheduler": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.31.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.32.1",
+    "hostnames": [
+     "canary-32.internal"
+    ]
+   }
+  ]
+ },
+ "read": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.33.010"
+   ]
+  }
+ },
+ "resultsCache": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.34.010"
+   ]
+  }
+ },
+ "ruler": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.35.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.36.1",
+    "hostnames": [
+     "canary-36.internal"
+    ]
+   }
+  ]
+ },
+ "singleBinary": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.37.010"
+   ]
+  }
+ },
+ "tableManager": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.38.010"
+   ]
+  }
+ },
+ "write": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.39.010"
+   ]
+  }
+ },
+ "grafana-agent-operator": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.40.1",
+    "hostnames": [
+     "canary-40.internal"
+    ]
+   }
+  ]
+ },
+ "minio": {
+  "consoleService": {
+   "externalIPs": [
+    "192.168.41.010"
+   ],
+   "loadBalancerSourceRanges": [
+    "10.42.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  },
+  "service": {
+   "externalIPs": [
+    "192.168.43.010"
+   ],
+   "loadBalancerSourceRanges": [
+    "10.44.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "rollout_operator": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.45.1",
+    "hostnames": [
+     "canary-45.internal"
+    ]
+   }
+  ]
+ }
+}

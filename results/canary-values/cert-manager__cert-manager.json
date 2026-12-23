@@ -1,0 +1,10 @@
+{
+ "hostAliases": [
+  {
+   "ip": "::ffff:10.0.1.1",
+   "hostnames": [
+    "canary-1.internal"
+   ]
+  }
+ ]
+}

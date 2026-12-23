@@ -1,0 +1,24 @@
+{
+ "dnsConfig": {
+  "nameservers": [
+   "010.096.1.010"
+  ]
+ },
+ "hostAliases": [
+  {
+   "ip": "::ffff:10.0.2.1",
+   "hostnames": [
+    "canary-2.internal"
+   ]
+  }
+ ],
+ "service": {
+  "externalIPs": [
+   "192.168.3.010"
+  ],
+  "loadBalancerSourceRanges": [
+   "10.4.0.1/16"
+  ],
+  "type": "LoadBalancer"
+ }
+}

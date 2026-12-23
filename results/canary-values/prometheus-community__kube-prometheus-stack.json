@@ -1,0 +1,195 @@
+{
+ "alertmanager": {
+  "alertmanagerSpec": {
+   "dnsConfig": {
+    "nameservers": [
+     "010.096.1.010"
+    ]
+   },
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.2.1",
+     "hostnames": [
+      "canary-2.internal"
+     ]
+    }
+   ]
+  },
+  "service": {
+   "externalIPs": [
+    "192.168.3.010"
+   ],
+   "loadBalancerSourceRanges": [
+    "10.4.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  },
+  "servicePerReplica": {
+   "loadBalancerSourceRanges": [
+    "10.5.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "prometheus": {
+  "prometheusSpec": {
+   "dnsConfig": {
+    "nameservers": [
+     "010.096.6.010"
+    ]
+   },
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.7.1",
+     "hostnames": [
+      "canary-7.internal"
+     ]
+    }
+   ]
+  },
+  "service": {
+   "externalIPs": [
+    "192.168.8.010"
+   ],
+   "loadBalancerSourceRanges": [
+    "10.9.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  },
+  "servicePerReplica": {
+   "loadBalancerSourceRanges": [
+    "10.10.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  },
+  "thanosServiceExternal": {
+   "loadBalancerSourceRanges": [
+    "10.11.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "prometheusOperator": {
+  "admissionWebhooks": {
+   "deployment": {
+    "dnsConfig": {
+     "nameservers": [
+      "010.096.12.010"
+     ]
+    },
+    "service": {
+     "externalIPs": [
+      "192.168.13.010"
+     ],
+     "loadBalancerSourceRanges": [
+      "10.14.0.1/16"
+     ],
+     "type": "LoadBalancer"
+    }
+   }
+  },
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.15.010"
+   ]
+  },
+  "service": {
+   "externalIPs": [
+    "192.168.16.010"
+   ],
+   "loadBalancerSourceRanges": [
+    "10.17.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "thanosRuler": {
+  "service": {
+   "externalIPs": [
+    "192.168.18.010"
+   ],
+   "loadBalancerSourceRanges": [
+    "10.19.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  },
+  "thanosRulerSpec": {
+   "dnsConfig": {
+    "nameservers": [
+     "010.096.20.010"
+    ]
+   },
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.21.1",
+     "hostnames": [
+      "canary-21.internal"
+     ]
+    }
+   ]
+  }
+ },
+ "grafana": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.22.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.23.1",
+    "hostnames": [
+     "canary-23.internal"
+    ]
+   }
+  ],
+  "imageRenderer": {
+   "dnsConfig": {
+    "nameservers": [
+     "010.096.24.010"
+    ]
+   },
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.25.1",
+     "hostnames": [
+      "canary-25.internal"
+     ]
+    }
+   ]
+  },
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.26.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "kube-state-metrics": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.27.010"
+   ]
+  },
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.28.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "prometheus-node-exporter": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.29.010"
+   ]
+  }
+ },
+ "prometheus-windows-exporter": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.30.010"
+   ]
+  }
+ }
+}

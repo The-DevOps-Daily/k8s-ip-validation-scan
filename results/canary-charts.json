@@ -1,0 +1,504 @@
+[
+  {
+    "chart": "prometheus-community/kube-prometheus-stack",
+    "version": "96.9.4",
+    "hasValuesSchema": false,
+    "knobs": 30,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-custom-resource": 4,
+      "reaches-core-field": 13,
+      "not-rendered": 13
+    }
+  },
+  {
+    "chart": "cert-manager/cert-manager",
+    "version": "1.22.0",
+    "hasValuesSchema": true,
+    "knobs": 1,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 1
+    }
+  },
+  {
+    "chart": "argo/argo-cd",
+    "version": "10.20.13",
+    "hasValuesSchema": false,
+    "knobs": 14,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 11,
+      "not-rendered": 3
+    }
+  },
+  {
+    "chart": "ingress-nginx/ingress-nginx",
+    "version": "4.15.1",
+    "hasValuesSchema": false,
+    "knobs": 12,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 6,
+      "not-rendered": 6
+    }
+  },
+  {
+    "chart": "prometheus-community/prometheus",
+    "version": "31.3.1",
+    "hasValuesSchema": true,
+    "knobs": 13,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 12,
+      "not-rendered": 1
+    }
+  },
+  {
+    "chart": "bitnami/redis",
+    "version": "28.3.20",
+    "hasValuesSchema": false,
+    "knobs": 11,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 7,
+      "not-rendered": 4
+    }
+  },
+  {
+    "chart": "traefik/traefik",
+    "version": "43.3.1",
+    "hasValuesSchema": true,
+    "knobs": 2,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 2
+    }
+  },
+  {
+    "chart": "bitnami/postgresql",
+    "version": "18.12.34",
+    "hasValuesSchema": false,
+    "knobs": 5,
+    "mode": "combined",
+    "outcomes": {
+      "not-rendered": 3,
+      "reaches-core-field": 2
+    }
+  },
+  {
+    "chart": "k8s-dashboard/kubernetes-dashboard",
+    "version": "7.14.0",
+    "hasValuesSchema": false,
+    "knobs": 15,
+    "mode": "combined",
+    "outcomes": {
+      "not-rendered": 14,
+      "reaches-core-field": 1
+    }
+  },
+  {
+    "chart": "grafana/loki",
+    "version": "7.7.0",
+    "hasValuesSchema": true,
+    "knobs": 45,
+    "mode": "combined",
+    "outcomes": {
+      "not-rendered": 38,
+      "reaches-core-field": 7
+    }
+  },
+  {
+    "chart": "metrics-server/metrics-server",
+    "version": "3.14.0",
+    "hasValuesSchema": false,
+    "knobs": 1,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 1
+    }
+  },
+  {
+    "chart": "hashicorp/vault",
+    "version": "0.35.0",
+    "hasValuesSchema": true,
+    "knobs": 1,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 1
+    }
+  },
+  {
+    "chart": "gitlab/gitlab",
+    "version": "10.7.0",
+    "hasValuesSchema": false,
+    "knobs": 28,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 11,
+      "not-rendered": 17
+    }
+  },
+  {
+    "chart": "harbor/harbor",
+    "version": "1.20.0",
+    "hasValuesSchema": false,
+    "knobs": 0,
+    "outcomes": {}
+  },
+  {
+    "chart": "bitnami/keycloak",
+    "version": "25.2.0",
+    "hasValuesSchema": false,
+    "knobs": 9,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 5,
+      "not-rendered": 4
+    }
+  },
+  {
+    "chart": "jenkinsci/jenkins",
+    "version": "5.15.23",
+    "hasValuesSchema": false,
+    "knobs": 3,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 2,
+      "not-rendered": 1
+    }
+  },
+  {
+    "chart": "external-secrets-operator/external-secrets",
+    "version": "3.0.0",
+    "hasValuesSchema": true,
+    "knobs": 5,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 4,
+      "not-rendered": 1
+    }
+  },
+  {
+    "chart": "external-dns/external-dns",
+    "version": "1.24.0",
+    "hasValuesSchema": true,
+    "knobs": 2,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 2
+    }
+  },
+  {
+    "chart": "longhorn/longhorn",
+    "version": "1.13.1",
+    "hasValuesSchema": false,
+    "knobs": 0,
+    "outcomes": {}
+  },
+  {
+    "chart": "bitnami/rabbitmq",
+    "version": "16.0.14",
+    "hasValuesSchema": true,
+    "knobs": 4,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 4
+    }
+  },
+  {
+    "chart": "aws/aws-load-balancer-controller",
+    "version": "3.8.0",
+    "hasValuesSchema": false,
+    "knobs": 0,
+    "outcomes": {}
+  },
+  {
+    "chart": "gitlab/gitlab-runner",
+    "version": "0.96.0",
+    "hasValuesSchema": false,
+    "knobs": 2,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 2
+    }
+  },
+  {
+    "chart": "bitnami/kafka",
+    "version": "32.4.3",
+    "hasValuesSchema": false,
+    "knobs": 8,
+    "mode": "combined",
+    "outcomes": {
+      "not-rendered": 5,
+      "reaches-core-field": 3
+    }
+  },
+  {
+    "chart": "cilium/cilium",
+    "version": "1.20.6",
+    "hasValuesSchema": true,
+    "knobs": 1,
+    "mode": "combined",
+    "outcomes": {
+      "not-rendered": 1
+    }
+  },
+  {
+    "chart": "bitnami/external-dns",
+    "version": "9.0.3",
+    "hasValuesSchema": false,
+    "knobs": 4,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 4
+    }
+  },
+  {
+    "chart": "apache-airflow/airflow",
+    "version": "1.22.0",
+    "hasValuesSchema": true,
+    "knobs": 14,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 7,
+      "not-rendered": 7
+    }
+  },
+  {
+    "chart": "bitnami/mysql",
+    "version": "14.0.3",
+    "hasValuesSchema": true,
+    "knobs": 7,
+    "mode": "combined",
+    "outcomes": {
+      "not-rendered": 4,
+      "reaches-core-field": 3
+    }
+  },
+  {
+    "chart": "elastic/elasticsearch",
+    "version": "8.5.1",
+    "hasValuesSchema": false,
+    "knobs": 2,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 2
+    }
+  },
+  {
+    "chart": "bitnami/mongodb",
+    "version": "20.0.26",
+    "hasValuesSchema": false,
+    "knobs": 10,
+    "mode": "combined",
+    "outcomes": {
+      "not-rendered": 7,
+      "reaches-core-field": 3
+    }
+  },
+  {
+    "chart": "vmware-tanzu/velero",
+    "version": "12.2.6",
+    "hasValuesSchema": true,
+    "knobs": 4,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 2,
+      "not-rendered": 2
+    }
+  },
+  {
+    "chart": "nextcloud/nextcloud",
+    "version": "9.4.7",
+    "hasValuesSchema": false,
+    "knobs": 23,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 1,
+      "not-rendered": 22
+    }
+  },
+  {
+    "chart": "cluster-autoscaler/cluster-autoscaler",
+    "version": "9.61.0",
+    "hasValuesSchema": false,
+    "knobs": 3,
+    "mode": "combined",
+    "outcomes": {
+      "not-rendered": 1,
+      "reaches-core-field": 2
+    }
+  },
+  {
+    "chart": "bitnami/minio",
+    "version": "17.0.21",
+    "hasValuesSchema": false,
+    "knobs": 4,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 4
+    }
+  },
+  {
+    "chart": "metallb/metallb",
+    "version": "0.16.2",
+    "hasValuesSchema": true,
+    "knobs": 0,
+    "outcomes": {}
+  },
+  {
+    "chart": "kyverno/kyverno",
+    "version": "3.10.0",
+    "hasValuesSchema": false,
+    "knobs": 4,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 4
+    }
+  },
+  {
+    "chart": "cloudnative-pg/cloudnative-pg",
+    "version": "0.30.0",
+    "hasValuesSchema": true,
+    "knobs": 0,
+    "outcomes": {}
+  },
+  {
+    "chart": "istio-official/istiod",
+    "version": "1.30.9",
+    "error": "fetch failed"
+  },
+  {
+    "chart": "rancher-stable/rancher",
+    "version": "2.16.0",
+    "hasValuesSchema": true,
+    "knobs": 0,
+    "outcomes": {}
+  },
+  {
+    "chart": "argo/argo-workflows",
+    "version": "2.0.23",
+    "hasValuesSchema": false,
+    "knobs": 5,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 3,
+      "not-rendered": 2
+    }
+  },
+  {
+    "chart": "gitea/gitea",
+    "version": "12.7.0",
+    "hasValuesSchema": false,
+    "knobs": 29,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 11,
+      "not-rendered": 18
+    }
+  },
+  {
+    "chart": "sonarqube/sonarqube",
+    "version": "2026.6.1001",
+    "hasValuesSchema": true,
+    "knobs": 6,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 1,
+      "not-rendered": 5
+    }
+  },
+  {
+    "chart": "fluent/fluent-bit",
+    "version": "0.59.1",
+    "hasValuesSchema": false,
+    "knobs": 4,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 4
+    }
+  },
+  {
+    "chart": "datadog/datadog",
+    "version": "3.293.0",
+    "hasValuesSchema": true,
+    "knobs": 5,
+    "mode": "combined",
+    "outcomes": {
+      "not-rendered": 4,
+      "reaches-core-field": 1
+    }
+  },
+  {
+    "chart": "oauth2-proxy/oauth2-proxy",
+    "version": "10.7.4",
+    "hasValuesSchema": false,
+    "knobs": 3,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 1,
+      "not-rendered": 2
+    }
+  },
+  {
+    "chart": "runix/pgadmin4",
+    "version": "1.72.0",
+    "hasValuesSchema": false,
+    "knobs": 2,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 2
+    }
+  },
+  {
+    "chart": "bitnami/nginx",
+    "version": "25.2.22",
+    "hasValuesSchema": false,
+    "knobs": 3,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 3
+    }
+  },
+  {
+    "chart": "bitnami/wordpress",
+    "version": "34.2.16",
+    "hasValuesSchema": false,
+    "knobs": 9,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 4,
+      "not-rendered": 5
+    }
+  },
+  {
+    "chart": "bitnami/thanos",
+    "version": "17.3.1",
+    "hasValuesSchema": false,
+    "knobs": 28,
+    "mode": "combined",
+    "outcomes": {
+      "not-rendered": 21,
+      "reaches-core-field": 7
+    }
+  },
+  {
+    "chart": "goauthentik/authentik",
+    "version": "2026.11.1",
+    "hasValuesSchema": false,
+    "knobs": 10,
+    "mode": "combined",
+    "outcomes": {
+      "reaches-core-field": 5,
+      "not-rendered": 5
+    }
+  },
+  {
+    "chart": "bitnami-labs/sealed-secrets",
+    "version": "2.18.6",
+    "hasValuesSchema": false,
+    "knobs": 0,
+    "outcomes": {}
+  }
+]

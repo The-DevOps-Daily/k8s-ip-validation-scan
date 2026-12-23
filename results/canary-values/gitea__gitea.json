@@ -1,0 +1,228 @@
+{
+ "dnsConfig": {
+  "nameservers": [
+   "010.096.1.010"
+  ]
+ },
+ "global": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.2.1",
+    "hostnames": [
+     "canary-2.internal"
+    ]
+   }
+  ]
+ },
+ "service": {
+  "http": {
+   "externalIPs": [
+    "192.168.3.010"
+   ],
+   "loadBalancerSourceRanges": [
+    "10.4.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  },
+  "ssh": {
+   "externalIPs": [
+    "192.168.5.010"
+   ],
+   "loadBalancerSourceRanges": [
+    "10.6.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "postgresql": {
+  "passwordUpdateJob": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.7.1",
+     "hostnames": [
+      "canary-7.internal"
+     ]
+    }
+   ]
+  },
+  "primary": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.8.1",
+     "hostnames": [
+      "canary-8.internal"
+     ]
+    }
+   ],
+   "service": {
+    "loadBalancerSourceRanges": [
+     "10.9.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  },
+  "readReplicas": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.10.1",
+     "hostnames": [
+      "canary-10.internal"
+     ]
+    }
+   ],
+   "service": {
+    "loadBalancerSourceRanges": [
+     "10.11.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  }
+ },
+ "postgresql-ha": {
+  "metrics": {
+   "service": {
+    "loadBalancerSourceRanges": [
+     "10.12.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  },
+  "pgpool": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.13.1",
+     "hostnames": [
+      "canary-13.internal"
+     ]
+    }
+   ]
+  },
+  "postgresql": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.14.1",
+     "hostnames": [
+      "canary-14.internal"
+     ]
+    }
+   ]
+  },
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.15.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  },
+  "witness": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.16.1",
+     "hostnames": [
+      "canary-16.internal"
+     ]
+    }
+   ]
+  }
+ },
+ "valkey": {
+  "metrics": {
+   "service": {
+    "loadBalancerSourceRanges": [
+     "10.17.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  },
+  "primary": {
+   "dnsConfig": {
+    "nameservers": [
+     "010.096.18.010"
+    ]
+   },
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.19.1",
+     "hostnames": [
+      "canary-19.internal"
+     ]
+    }
+   ],
+   "service": {
+    "externalIPs": [
+     "192.168.20.010"
+    ],
+    "loadBalancerSourceRanges": [
+     "10.21.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  },
+  "replica": {
+   "dnsConfig": {
+    "nameservers": [
+     "010.096.22.010"
+    ]
+   },
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.23.1",
+     "hostnames": [
+      "canary-23.internal"
+     ]
+    }
+   ],
+   "service": {
+    "loadBalancerSourceRanges": [
+     "10.24.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  },
+  "sentinel": {
+   "service": {
+    "loadBalancerSourceRanges": [
+     "10.25.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  }
+ },
+ "valkey-cluster": {
+  "cluster": {
+   "externalAccess": {
+    "service": {
+     "loadBalancerSourceRanges": [
+      "10.26.0.1/16"
+     ],
+     "type": "LoadBalancer"
+    }
+   }
+  },
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.27.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  },
+  "updateJob": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.28.1",
+     "hostnames": [
+      "canary-28.internal"
+     ]
+    }
+   ]
+  },
+  "valkey": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.29.1",
+     "hostnames": [
+      "canary-29.internal"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "agents": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.1.010"
+   ]
+  }
+ },
+ "clusterAgent": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.2.010"
+   ]
+  }
+ },
+ "clusterChecksRunner": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.3.010"
+   ]
+  }
+ },
+ "otelAgentGateway": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.4.010"
+   ]
+  }
+ },
+ "datadog-operator": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.5.010"
+   ]
+  }
+ }
+}

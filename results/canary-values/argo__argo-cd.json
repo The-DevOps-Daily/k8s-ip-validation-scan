@@ -1,0 +1,97 @@
+{
+ "applicationSet": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.1.010"
+   ]
+  }
+ },
+ "commitServer": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.2.010"
+   ]
+  }
+ },
+ "controller": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.3.010"
+   ]
+  }
+ },
+ "dex": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.4.010"
+   ]
+  }
+ },
+ "global": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.5.1",
+    "hostnames": [
+     "canary-5.internal"
+    ]
+   }
+  ]
+ },
+ "notifications": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.6.010"
+   ]
+  }
+ },
+ "redis": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.7.010"
+   ]
+  }
+ },
+ "redisSecretInit": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.8.010"
+   ]
+  }
+ },
+ "repoServer": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.9.010"
+   ]
+  }
+ },
+ "server": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.10.010"
+   ]
+  },
+  "service": {
+   "externalIPs": [
+    "192.168.11.010"
+   ],
+   "loadBalancerSourceRanges": [
+    "10.12.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "redis-ha": {
+  "haproxy": {
+   "service": {
+    "externalIPs": [
+     "192.168.13.010"
+    ],
+    "loadBalancerSourceRanges": [
+     "10.14.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  }
+ }
+}

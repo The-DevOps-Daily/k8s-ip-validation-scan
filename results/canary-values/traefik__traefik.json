@@ -1,0 +1,17 @@
+{
+ "deployment": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.1.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.2.1",
+    "hostnames": [
+     "canary-2.internal"
+    ]
+   }
+  ]
+ }
+}

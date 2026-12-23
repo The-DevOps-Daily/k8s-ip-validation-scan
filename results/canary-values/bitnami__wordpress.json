@@ -1,0 +1,76 @@
+{
+ "hostAliases": [
+  {
+   "ip": "::ffff:10.0.1.1",
+   "hostnames": [
+    "canary-1.internal"
+   ]
+  }
+ ],
+ "service": {
+  "loadBalancerSourceRanges": [
+   "10.2.0.1/16"
+  ],
+  "type": "LoadBalancer"
+ },
+ "mariadb": {
+  "passwordUpdateJob": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.3.1",
+     "hostnames": [
+      "canary-3.internal"
+     ]
+    }
+   ]
+  },
+  "primary": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.4.1",
+     "hostnames": [
+      "canary-4.internal"
+     ]
+    }
+   ],
+   "service": {
+    "loadBalancerSourceRanges": [
+     "10.5.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  },
+  "secondary": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.6.1",
+     "hostnames": [
+      "canary-6.internal"
+     ]
+    }
+   ],
+   "service": {
+    "loadBalancerSourceRanges": [
+     "10.7.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  }
+ },
+ "memcached": {
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.8.1",
+    "hostnames": [
+     "canary-8.internal"
+    ]
+   }
+  ],
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.9.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ }
+}

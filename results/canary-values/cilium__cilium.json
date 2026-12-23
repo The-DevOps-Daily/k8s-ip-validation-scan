@@ -1,0 +1,12 @@
+{
+ "clustermesh": {
+  "apiserver": {
+   "service": {
+    "loadBalancerSourceRanges": [
+     "10.1.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  }
+ }
+}

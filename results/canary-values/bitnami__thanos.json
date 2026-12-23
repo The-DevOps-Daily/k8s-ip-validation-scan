@@ -1,0 +1,202 @@
+{
+ "bucketweb": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.1.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.2.1",
+    "hostnames": [
+     "canary-2.internal"
+    ]
+   }
+  ],
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.3.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "compactor": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.4.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.5.1",
+    "hostnames": [
+     "canary-5.internal"
+    ]
+   }
+  ],
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.6.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "query": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.7.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.8.1",
+    "hostnames": [
+     "canary-8.internal"
+    ]
+   }
+  ],
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.9.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  },
+  "serviceGrpc": {
+   "loadBalancerSourceRanges": [
+    "10.10.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "queryFrontend": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.11.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.12.1",
+    "hostnames": [
+     "canary-12.internal"
+    ]
+   }
+  ],
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.13.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "receive": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.14.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.15.1",
+    "hostnames": [
+     "canary-15.internal"
+    ]
+   }
+  ],
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.16.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "receiveDistributor": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.17.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.18.1",
+    "hostnames": [
+     "canary-18.internal"
+    ]
+   }
+  ]
+ },
+ "ruler": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.19.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.20.1",
+    "hostnames": [
+     "canary-20.internal"
+    ]
+   }
+  ],
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.21.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "storegateway": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.22.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.23.1",
+    "hostnames": [
+     "canary-23.internal"
+    ]
+   }
+  ],
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.24.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "minio": {
+  "console": {
+   "hostAliases": [
+    {
+     "ip": "::ffff:10.0.25.1",
+     "hostnames": [
+      "canary-25.internal"
+     ]
+    }
+   ],
+   "service": {
+    "loadBalancerSourceRanges": [
+     "10.26.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.27.1",
+    "hostnames": [
+     "canary-27.internal"
+    ]
+   }
+  ],
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.28.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ }
+}

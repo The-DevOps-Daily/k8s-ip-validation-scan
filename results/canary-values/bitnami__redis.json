@@ -1,0 +1,77 @@
+{
+ "master": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.1.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.2.1",
+    "hostnames": [
+     "canary-2.internal"
+    ]
+   }
+  ],
+  "service": {
+   "externalIPs": [
+    "192.168.3.010"
+   ],
+   "loadBalancerSourceRanges": [
+    "10.4.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "metrics": {
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.5.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "replica": {
+  "dnsConfig": {
+   "nameservers": [
+    "010.096.6.010"
+   ]
+  },
+  "hostAliases": [
+   {
+    "ip": "::ffff:10.0.7.1",
+    "hostnames": [
+     "canary-7.internal"
+    ]
+   }
+  ],
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.8.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ },
+ "sentinel": {
+  "externalAccess": {
+   "service": {
+    "loadBalancerSourceRanges": [
+     "10.9.0.1/16"
+    ],
+    "type": "LoadBalancer"
+   }
+  },
+  "masterService": {
+   "loadBalancerSourceRanges": [
+    "10.10.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  },
+  "service": {
+   "loadBalancerSourceRanges": [
+    "10.11.0.1/16"
+   ],
+   "type": "LoadBalancer"
+  }
+ }
+}
