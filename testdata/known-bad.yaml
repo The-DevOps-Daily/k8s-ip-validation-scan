@@ -73,7 +73,7 @@ kind: EndpointSlice
 metadata: {name: external-db-v6, labels: {kubernetes.io/service-name: external-db}}
 addressType: IPv6
 endpoints:
-  - addresses: ["2001:db8:0:0::5"]   # BAD here: IPv6 EndpointSlices require canonical form
+  - addresses: ["2001:db8:0:0::5"]   # BAD, and was before KEP-4858: IPv6 EndpointSlices require canonical form
 ports: [{port: 5432}]
 ---
 apiVersion: monitoring.coreos.com/v1

@@ -41,3 +41,17 @@ spec:
   dnsConfig:
     nameservers: ["010.096.000.010"]
   containers: [{name: app, image: busybox:1.37}]
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata: {name: db, namespace: ratchet}
+spec:
+  serviceName: db
+  replicas: 1
+  selector: {matchLabels: {app: db}}
+  template:
+    metadata: {labels: {app: db}}
+    spec:
+      dnsConfig:
+        nameservers: ["010.096.000.010"]
+      containers: [{name: db, image: busybox:1.37}]

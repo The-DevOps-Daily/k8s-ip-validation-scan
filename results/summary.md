@@ -42,6 +42,7 @@ Scanner and API server agree on 647 of 647 objects.
 | seed Service on 1.38 emulating 1.37 with the gate off | 201 |
 | seed DaemonSet on 1.38 emulating 1.37 with the gate off | 201 |
 | seed Pod on 1.38 emulating 1.37 with the gate off | 201 |
+| seed StatefulSet on 1.38 emulating 1.37 with the gate off | 201 |
 | read the stored Deployment on plain 1.38 | 200 |
 | label the Deployment (unrelated change) | 422 |
 | rollout restart: change a template annotation, keep the nameserver | 422 |
@@ -51,6 +52,9 @@ Scanner and API server agree on 647 of 647 objects.
 | new ReplicaSet from the stored template (what a rollout creates) | 422 |
 | new Pod from the stored template (what a ReplicaSet or DaemonSet creates) | 422 |
 | label the DaemonSet (unrelated change) | 422 |
+| label the StatefulSet (unrelated change) | 200 |
+| scale the StatefulSet through /scale | 200 |
+| new Pod from the stored StatefulSet template | 422 |
 | label the Pod (unrelated change) | 422 |
 | write Pod status (what the scheduler and kubelet do) | 200 |
 | label the Service (unrelated change) | 200 |

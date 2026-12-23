@@ -80,7 +80,8 @@ charts on 23 Dec 2026:
 - On 1.38, a Deployment, DaemonSet or Pod that already holds an old-style
   nameserver or host alias rejected every update we tried, even a label
   change or a `/scale` call, until the value was fixed. Status writes still work. Services
-  keep their old values on unrelated updates.
+  keep their old values on unrelated updates. A StatefulSet accepted a label
+  and a `/scale` call, but a Pod built from its template was still rejected.
 
 ## Limits
 

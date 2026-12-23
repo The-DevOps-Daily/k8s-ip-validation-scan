@@ -48,7 +48,7 @@ type kindIP int
 const (
 	ipLegacy kindIP = iota
 	cidrLegacy
-	ipStrict   // canonical form required (IPv6 EndpointSlice addresses)
+	ipStrict   // canonical form required, always (IPv6 EndpointSlice addresses)
 	cidrStrict // fields that were always strict (ServiceCIDR)
 )
 
@@ -385,8 +385,9 @@ func check(label, kind, name, p, fld, scope, value string, k kindIP) {
 			warns = validation.GetWarningsForCIDR(fp, value)
 		}
 	case ipStrict:
+		// IPv6 EndpointSlice addresses required canonical form before KEP-4858 too.
 		strict = validation.IsValidIP(fp, value)
-		loose = validation.IsValidIPForLegacyField(fp, value, false, nil)
+		loose = strict
 	case cidrStrict:
 		strict = validation.IsValidCIDR(fp, value)
 		loose = strict

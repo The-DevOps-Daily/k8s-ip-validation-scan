@@ -1,2 +1,2 @@
-{"test":"locked-gate-off","featureGates":"StrictIPCIDRValidation=false","exitCode":1,"message":"E1223 18:10:11.489932  869783 run.go:72] \"command failed\" err=\"cannot set feature gate StrictIPCIDRValidation to false, feature is locked to true\""}
-{"test":"removed-gate","featureGates":"NodeSwap=true","exitCode":1,"message":"E1223 18:10:11.634789  869795 run.go:72] \"command failed\" err=\"unrecognized feature gate: NodeSwap\""}
+{"test":"locked-gate-off","featureGates":"StrictIPCIDRValidation=false","exitCode":1,"message":"E1223 18:17:53.776225  874329 run.go:72] \"command failed\" err=\"cannot set feature gate StrictIPCIDRValidation to false, feature is locked to true\""}
+{"test":"removed-gate","featureGates":"NodeSwap=true","exitCode":1,"message":"E1223 18:17:53.897943  874341 run.go:72] \"command failed\" err=\"unrecognized feature gate: NodeSwap\""}

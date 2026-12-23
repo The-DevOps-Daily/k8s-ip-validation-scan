@@ -21,7 +21,8 @@ DEP = f"apis/apps/v1/namespaces/{NS}/deployments"
 SVC = f"api/v1/namespaces/{NS}/services"
 DS = f"apis/apps/v1/namespaces/{NS}/daemonsets"
 POD = f"api/v1/namespaces/{NS}/pods"
-PATHS = {"Deployment": DEP, "Service": SVC, "DaemonSet": DS, "Pod": POD}
+STS = f"apis/apps/v1/namespaces/{NS}/statefulsets"
+PATHS = {"Deployment": DEP, "Service": SVC, "DaemonSet": DS, "Pod": POD, "StatefulSet": STS}
 
 
 def call(method, path, body=None, ctype="application/json", dry=False):
@@ -83,6 +84,15 @@ record(out, "new Pod from the stored template (what a ReplicaSet or DaemonSet cr
 
 record(out, "label the DaemonSet (unrelated change)", "accepted",
        call("PATCH", f"{DS}/node-agent", {"metadata": {"labels": {"team": "infra"}}}, merge))
+record(out, "label the StatefulSet (unrelated change)", "accepted",
+       call("PATCH", f"{STS}/db", {"metadata": {"labels": {"team": "db"}}}, merge))
+record(out, "scale the StatefulSet through /scale", "accepted",
+       call("PATCH", f"{STS}/db/scale", {"spec": {"replicas": 2}}, merge))
+code, sts, _ = call("GET", f"{STS}/db")
+sts_pod = {"apiVersion": "v1", "kind": "Pod", "metadata": {"name": "db-0", "labels": sts["spec"]["template"]["metadata"].get("labels", {})},
+           "spec": sts["spec"]["template"]["spec"]}
+record(out, "new Pod from the stored StatefulSet template", "rejected",
+       call("POST", POD, sts_pod, dry=True))
 record(out, "label the Pod (unrelated change)", "accepted",
        call("PATCH", f"{POD}/standalone", {"metadata": {"labels": {"team": "app"}}}, merge))
 code, p, _ = call("GET", f"{POD}/standalone")

@@ -160,13 +160,13 @@
       "test": "locked-gate-off",
       "featureGates": "StrictIPCIDRValidation=false",
       "exitCode": 1,
-      "message": "E1223 18:10:11.489932  869783 run.go:72] \"command failed\" err=\"cannot set feature gate StrictIPCIDRValidation to false, feature is locked to true\""
+      "message": "E1223 18:17:53.776225  874329 run.go:72] \"command failed\" err=\"cannot set feature gate StrictIPCIDRValidation to false, feature is locked to true\""
     },
     {
       "test": "removed-gate",
       "featureGates": "NodeSwap=true",
       "exitCode": 1,
-      "message": "E1223 18:10:11.634789  869795 run.go:72] \"command failed\" err=\"unrecognized feature gate: NodeSwap\""
+      "message": "E1223 18:17:53.897943  874341 run.go:72] \"command failed\" err=\"unrecognized feature gate: NodeSwap\""
     }
   ],
   "ratchet": [
@@ -187,6 +187,11 @@
     },
     {
       "step": "seed Pod on 1.38 emulating 1.37 with the gate off",
+      "status": 201,
+      "expectedFromBlog": "accepted"
+    },
+    {
+      "step": "seed StatefulSet on 1.38 emulating 1.37 with the gate off",
       "status": 201,
       "expectedFromBlog": "accepted"
     },
@@ -236,6 +241,21 @@
       "expectedFromBlog": "accepted"
     },
     {
+      "step": "label the StatefulSet (unrelated change)",
+      "status": 200,
+      "expectedFromBlog": "accepted"
+    },
+    {
+      "step": "scale the StatefulSet through /scale",
+      "status": 200,
+      "expectedFromBlog": "accepted"
+    },
+    {
+      "step": "new Pod from the stored StatefulSet template",
+      "status": 422,
+      "expectedFromBlog": "rejected"
+    },
+    {
       "step": "label the Pod (unrelated change)",
       "status": 422,
       "expectedFromBlog": "accepted"
@@ -279,8 +299,8 @@
   "stamp": {
     "files": {
       "charts.lock.json": "9d0c5cb001d83f7a14822aa1cf0a6c7594c552aee00a06c67e0f574e8d7eb276",
-      "cmd/ipscan/main.go": "1c03ec298e6ca667faf74e9b54f5936e732fc29e5159a48d291fc318a1fb9401",
-      "cmd/ipscan/main_test.go": "086a2ce2b2345ab50764ec9ecf5023ccf8d371276152070affcabdddfc18cb57",
+      "cmd/ipscan/main.go": "b88022bb4b8ccf7f94bebc58888c6b81adcb7aaab013a0617eb810db15bdb9e3",
+      "cmd/ipscan/main_test.go": "6df1233fda29a1294e41c81c6f2feb7c92ffae8f60344b564351de9204143a78",
       "go.mod": "e44283d9a5b66df7108299b0dbf69bdbe4eb4a66a9343222b389de94e4cb012d",
       "go.sum": "e3c4d23b6911b3b51c3ddbd9aba2f127b8822adeb2fbb8f59b53175fe3a5688b",
       "scripts/00-tools.sh": "02c3caaa399c779b9faf41b41ceb8a3a5a4e8a62fc8aee2990427182b6bd07f6",
@@ -290,10 +310,10 @@
       "scripts/04-canary.py": "7e2d7591ebe273663a411dad7fa11228ee94a701be678f2cfd3e985982d128c5",
       "scripts/05-apiserver-check.py": "0d3ebe9330080457fb70b1cabb800e65eff963dd10d607d10e6f2723a3ebda9f",
       "scripts/05-apiserver.sh": "6440e99d445c661cf426c13f6f200bc10ec255edf0bad7399c3c67c63836d247",
-      "scripts/06-ratchet.py": "db07b5ba63321c62ecfbbc01c76eafeb93a67f3a369559270cbe4b664f83caee",
+      "scripts/06-ratchet.py": "054fafddfeb4cd417079764640b6704a4402d84a344162931e14acfb2e6d44a2",
       "scripts/07-summarize.py": "82d44810e502deb65aaa766fe7b421181e7b80d62752edd493e335ea36b950f2",
-      "testdata/known-bad.yaml": "318578031cd837ef5b8bdb8945409a3a343b775b26ecb7961f888a0bbc9709c5",
-      "testdata/ratchet.yaml": "92e3d5c6b089a7cfbf26f2fc1f4c02a0c446ca0ac2fa77833d5e791dfc3bdf45",
+      "testdata/known-bad.yaml": "9730123b373b3570cc60e304b7b2cd1d83ea20fec96c620d57aa93da3873e078",
+      "testdata/ratchet.yaml": "daaeeae783d221432577cc04d0fd685b195af11b14726073258d619264f570ea",
       "values/render-overrides.json": "d67bc0ccbb963301c5e000753b1bf9b964ff090887f3b36f48b17655b2afb662",
       "values/required/aws__aws-load-balancer-controller.yaml": "854a1571be6a4bd284f5d7fa6cb0e0b276ee3a50e0cbb53308bd24a1a502a697",
       "values/required/external-dns__external-dns.yaml": "276b8ec7c3d7c3e44f659e8044ada4af9d3a48c4d9afc439012c534b839f5032",

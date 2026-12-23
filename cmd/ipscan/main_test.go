@@ -37,7 +37,7 @@ func TestKnownBad(t *testing.T) {
 		"::ffff:10.0.0.5":    "rejected-strict",
 		"010.0.0.1":          "rejected-strict",
 		"{{ .Values.ip }}":   "invalid-always",
-		"2001:db8:0:0::5":    "rejected-strict",
+		"2001:db8:0:0::5":    "invalid-always",
 	}
 	for v, w := range want {
 		if got[v] != w {
