@@ -52,7 +52,8 @@ scripts/07-summarize.py        # results/summary.md and summary.json, with sha25
 - `04` looks for values keys named `dnsConfig`, `hostAliases`,
   `loadBalancerSourceRanges` and `externalIPs` in each chart and its bundled
   subcharts, sets a unique rejected value in each, renders once, and checks where
-  each value lands. The values it used are in `results/canary-values/`.
+  each value lands. For `loadBalancerSourceRanges` knobs whose sibling `type` is
+  ClusterIP or NodePort it also sets `type: LoadBalancer`. The values it used are in `results/canary-values/`.
 - `05` sends every object of a validated kind from both runs to a real
   kube-apiserver v1.38.0 as a dry-run create and compares its errors with
   `ipscan`'s, field by field. It then stores objects with old-style values
@@ -74,10 +75,11 @@ charts on 23 Dec 2026:
   validated field (`127.0.0.1`), nothing 1.38 rejects.
 - 391 values knobs in 42 charts; a rejected value passed straight through to a
   validated field in 41 charts. No chart's values schema blocked one.
-- `ipscan` and kube-apiserver v1.38.0 agreed on all 646 objects sent.
+- `ipscan` and kube-apiserver v1.38.0 agreed on all 647 objects sent (no
+  chart rendered an EndpointSlice, Node or ServiceCIDR).
 - On 1.38, a Deployment, DaemonSet or Pod that already holds an old-style
-  nameserver or host alias rejects every update, even a label change or a
-  `/scale` call, until the value is fixed. Status writes still work. Services
+  nameserver or host alias rejected every update we tried, even a label
+  change or a `/scale` call, until the value was fixed. Status writes still work. Services
   keep their old values on unrelated updates.
 
 ## Limits
@@ -91,6 +93,10 @@ charts on 23 Dec 2026:
   reviewed digest with a note.
 - Knob discovery only finds the four key names; free-form escape hatches such as
   `extraPodSpec` or raw manifests are not exercised.
+- `ipscan` checks the KEP-4858 format rules (leading zeros, IPv4-mapped IPv6,
+  host bits in a CIDR, canonical IPv6 where required), not other field rules
+  such as loopback addresses in `externalIPs`, the address family of an
+  EndpointSlice, or an `except` outside its `ipBlock`.
 - Custom resources are scanned by field name only; whether an operator copies the
   value into a core object depends on the operator.
 

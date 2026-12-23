@@ -67,6 +67,14 @@ metadata: {name: external-db}
 subsets:
   - addresses: [{ip: "::ffff:10.0.0.5"}]   # BAD
     ports: [{port: 5432}]
+--- # a separator with a comment must not hide the next document
+apiVersion: discovery.k8s.io/v1
+kind: EndpointSlice
+metadata: {name: external-db-v6, labels: {kubernetes.io/service-name: external-db}}
+addressType: IPv6
+endpoints:
+  - addresses: ["2001:db8:0:0::5"]   # BAD here: IPv6 EndpointSlices require canonical form
+ports: [{port: 5432}]
 ---
 apiVersion: monitoring.coreos.com/v1
 kind: Prometheus

@@ -48,6 +48,7 @@ type kindIP int
 const (
 	ipLegacy kindIP = iota
 	cidrLegacy
+	ipStrict   // canonical form required (IPv6 EndpointSlice addresses)
 	cidrStrict // fields that were always strict (ServiceCIDR)
 )
 
@@ -91,8 +92,13 @@ func main() {
 			fmt.Fprintln(os.Stderr, err)
 			os.Exit(1)
 		}
+		docs, err := splitDocs(os.Args[2], data)
+		if err != nil {
+			fmt.Fprintln(os.Stderr, err)
+			os.Exit(1)
+		}
 		w := bufio.NewWriter(os.Stdout)
-		for _, doc := range docSep.Split(string(data), -1) {
+		for _, doc := range docs {
 			if strings.TrimSpace(doc) == "" {
 				continue
 			}
@@ -126,14 +132,30 @@ func main() {
 	}
 }
 
-var docSep = regexp.MustCompile(`(?m)^---\s*$`)
+// A document separator may carry a trailing comment. Anything else after it
+// (an inline document) is refused rather than silently skipped.
+var (
+	docSep      = regexp.MustCompile(`(?m)^---[ \t]*(#.*)?$`)
+	docSepOther = regexp.MustCompile(`(?m)^---[ \t]*[^ \t#\n].*$`)
+)
+
+func splitDocs(path string, data []byte) ([]string, error) {
+	if m := docSepOther.Find(data); m != nil {
+		return nil, fmt.Errorf("%s: unsupported document separator %q", path, m)
+	}
+	return docSep.Split(string(data), -1), nil
+}
 
 func scanFile(label, path string) error {
 	data, err := os.ReadFile(path)
 	if err != nil {
 		return err
 	}
-	for i, doc := range docSep.Split(string(data), -1) {
+	docs, err := splitDocs(path, data)
+	if err != nil {
+		return err
+	}
+	for i, doc := range docs {
 		if strings.TrimSpace(doc) == "" {
 			continue
 		}
@@ -195,11 +217,12 @@ func scanObject(label string, obj map[string]any) {
 			}
 		}
 	case "EndpointSlice":
-		at := str(obj["addressType"])
-		if at == "IPv4" || at == "IPv6" {
+		// IPv4 slices use the legacy check; IPv6 slices also require canonical form.
+		k := map[string]kindIP{"IPv4": ipLegacy, "IPv6": ipStrict}
+		if kt, ok := k[str(obj["addressType"])]; ok {
 			for i, e := range list(obj["endpoints"]) {
 				for j, a := range list(get(e, "addresses")) {
-					emit(fmt.Sprintf("endpoints[%d].addresses[%d]", i, j), "endpointslice.address", "core", str(a), ipLegacy)
+					emit(fmt.Sprintf("endpoints[%d].addresses[%d]", i, j), "endpointslice.address", "core", str(a), kt)
 				}
 			}
 		}
@@ -361,6 +384,9 @@ func check(label, kind, name, p, fld, scope, value string, k kindIP) {
 		if len(loose) == 0 {
 			warns = validation.GetWarningsForCIDR(fp, value)
 		}
+	case ipStrict:
+		strict = validation.IsValidIP(fp, value)
+		loose = validation.IsValidIPForLegacyField(fp, value, false, nil)
 	case cidrStrict:
 		strict = validation.IsValidCIDR(fp, value)
 		loose = strict

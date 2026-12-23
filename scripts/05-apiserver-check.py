@@ -29,7 +29,7 @@ RESOURCES = {
     ("networking.k8s.io/v1", "Ingress"): "apis/networking.k8s.io/v1/namespaces/{ns}/ingresses",
     ("discovery.k8s.io/v1", "EndpointSlice"): "apis/discovery.k8s.io/v1/namespaces/{ns}/endpointslices",
 }
-IP_MESSAGES = ("leading 0s", "IPv4-mapped", "bits set beyond", "valid IP address", "valid CIDR")
+IP_MESSAGES = ("leading 0s", "IPv4-mapped", "bits set beyond", "valid IP address", "valid CIDR", "canonical form")
 
 
 def post(path, obj, dry=True):

@@ -96,12 +96,12 @@
       "disagree": 0
     },
     "testdata": {
-      "objects": 7,
+      "objects": 8,
       "accepted": 1,
-      "rejectedIP": 6,
+      "rejectedIP": 7,
       "rejectedOther": 0,
-      "ipFieldsRejected": 8,
-      "agree": 7,
+      "ipFieldsRejected": 9,
+      "agree": 8,
       "disagree": 0
     }
   },
@@ -143,6 +143,12 @@
       "warnings": 2
     },
     {
+      "kind": "EndpointSlice",
+      "name": "external-db-v6",
+      "status": 422,
+      "warnings": 0
+    },
+    {
       "kind": "Service",
       "name": "junk",
       "status": 422,
@@ -154,13 +160,13 @@
       "test": "locked-gate-off",
       "featureGates": "StrictIPCIDRValidation=false",
       "exitCode": 1,
-      "message": "E1223 17:55:50.620903  855748 run.go:72] \"command failed\" err=\"cannot set feature gate StrictIPCIDRValidation to false, feature is locked to true\""
+      "message": "E1223 18:10:11.489932  869783 run.go:72] \"command failed\" err=\"cannot set feature gate StrictIPCIDRValidation to false, feature is locked to true\""
     },
     {
       "test": "removed-gate",
       "featureGates": "NodeSwap=true",
       "exitCode": 1,
-      "message": "E1223 17:55:50.768994  855761 run.go:72] \"command failed\" err=\"unrecognized feature gate: NodeSwap\""
+      "message": "E1223 18:10:11.634789  869795 run.go:72] \"command failed\" err=\"unrecognized feature gate: NodeSwap\""
     }
   ],
   "ratchet": [
@@ -273,8 +279,8 @@
   "stamp": {
     "files": {
       "charts.lock.json": "9d0c5cb001d83f7a14822aa1cf0a6c7594c552aee00a06c67e0f574e8d7eb276",
-      "cmd/ipscan/main.go": "ed1a08568ef3de82d2213131d326f37f86d15a4e5cfa2ac9c4322b48e243752b",
-      "cmd/ipscan/main_test.go": "624a97e067b379fbfc070560e16045a31acb1da3370122a9e1719eed012012b8",
+      "cmd/ipscan/main.go": "1c03ec298e6ca667faf74e9b54f5936e732fc29e5159a48d291fc318a1fb9401",
+      "cmd/ipscan/main_test.go": "086a2ce2b2345ab50764ec9ecf5023ccf8d371276152070affcabdddfc18cb57",
       "go.mod": "e44283d9a5b66df7108299b0dbf69bdbe4eb4a66a9343222b389de94e4cb012d",
       "go.sum": "e3c4d23b6911b3b51c3ddbd9aba2f127b8822adeb2fbb8f59b53175fe3a5688b",
       "scripts/00-tools.sh": "02c3caaa399c779b9faf41b41ceb8a3a5a4e8a62fc8aee2990427182b6bd07f6",
@@ -282,11 +288,11 @@
       "scripts/02-fetch-charts.py": "4e0cc0d4d6b1af8be0275386157af379dec3fca28bc256f66aac432b5e8eed42",
       "scripts/03-render-defaults.py": "abfc7676bf26cfb577e1b9c30dbd242bfde5f9fd258dd126eb80358a4fd19be0",
       "scripts/04-canary.py": "7e2d7591ebe273663a411dad7fa11228ee94a701be678f2cfd3e985982d128c5",
-      "scripts/05-apiserver-check.py": "a93f3fe467023f4099f060d10815b1ee35b05cbc6f9cd1c19b2115b155432b0b",
+      "scripts/05-apiserver-check.py": "0d3ebe9330080457fb70b1cabb800e65eff963dd10d607d10e6f2723a3ebda9f",
       "scripts/05-apiserver.sh": "6440e99d445c661cf426c13f6f200bc10ec255edf0bad7399c3c67c63836d247",
       "scripts/06-ratchet.py": "db07b5ba63321c62ecfbbc01c76eafeb93a67f3a369559270cbe4b664f83caee",
-      "scripts/07-summarize.py": "ba60fce39cc6031a3ae4c9007ee7fd09a1bcc06489bdf44b40724cde94af7a09",
-      "testdata/known-bad.yaml": "068ec8d44b809212aa137ac9c97876e7b972f0be5d721a1ee390a468952b7a8e",
+      "scripts/07-summarize.py": "82d44810e502deb65aaa766fe7b421181e7b80d62752edd493e335ea36b950f2",
+      "testdata/known-bad.yaml": "318578031cd837ef5b8bdb8945409a3a343b775b26ecb7961f888a0bbc9709c5",
       "testdata/ratchet.yaml": "92e3d5c6b089a7cfbf26f2fc1f4c02a0c446ca0ac2fa77833d5e791dfc3bdf45",
       "values/render-overrides.json": "d67bc0ccbb963301c5e000753b1bf9b964ff090887f3b36f48b17655b2afb662",
       "values/required/aws__aws-load-balancer-controller.yaml": "854a1571be6a4bd284f5d7fa6cb0e0b276ee3a50e0cbb53308bd24a1a502a697",

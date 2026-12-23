@@ -88,7 +88,8 @@ md = [
     "# Results",
     "",
     f"Charts: top {c['picked']} Helm charts on Artifact Hub by stars (picked {lock['pickedAt']}), "
-    f"{c['fetched']} fetched, {c['rendered']} rendered with `helm template --kube-version 1.38.0`.",
+    f"{c['fetched']} fetched, {c['rendered']} rendered with `helm template` "
+    f"({c['rendered'] - len(c['renderedAtOtherKubeVersion'])} with `--kube-version 1.38.0`).",
     f"Not fetched: {', '.join(c['fetchFailed']) or 'none'}. Rendered at another kube version: "
     f"{c['renderedAtOtherKubeVersion'] or 'none'}.",
     "",

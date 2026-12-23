@@ -18,12 +18,12 @@
     "disagree": 0
   },
   "testdata": {
-    "objects": 7,
+    "objects": 8,
     "accepted": 1,
-    "rejectedIP": 6,
+    "rejectedIP": 7,
     "rejectedOther": 0,
-    "ipFieldsRejected": 8,
-    "agree": 7,
+    "ipFieldsRejected": 9,
+    "agree": 8,
     "disagree": 0
   }
 }

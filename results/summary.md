@@ -1,6 +1,6 @@
 # Results
 
-Charts: top 50 Helm charts on Artifact Hub by stars (picked 2026-12-23T15:09:59Z), 49 fetched, 49 rendered with `helm template --kube-version 1.38.0`.
+Charts: top 50 Helm charts on Artifact Hub by stars (picked 2026-12-23T15:09:59Z), 49 fetched, 49 rendered with `helm template` (48 with `--kube-version 1.38.0`).
 Not fetched: istio-official/istiod. Rendered at another kube version: {'rancher-stable/rancher': '1.37.0'}.
 
 ## Default values
@@ -25,9 +25,9 @@ Values schemas: 17 charts ship one (14 of them with knobs); knobs blocked by a s
 | --- | ---: | ---: | ---: | ---: | ---: |
 | defaults | 345 | 345 | 0 | 0 | 345 |
 | canary | 294 | 159 | 135 | 186 | 294 |
-| testdata | 7 | 1 | 6 | 8 | 7 |
+| testdata | 8 | 1 | 7 | 9 | 8 |
 
-Scanner and API server agree on 646 of 646 objects.
+Scanner and API server agree on 647 of 647 objects.
 
 ## Feature gates on v1.38.0
 
